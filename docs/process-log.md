@@ -13,3 +13,7 @@ Codex expanded the roadmap after PR #1 merged, checked task IDs and local links,
 ## 15 December 2026 · Conversation and requirements review
 
 Codex reviewed seven project chats, including shared branch history, against GitHub and the University Quest summary. Some older attachments were unavailable. The scope approval on main superseded the draft references. The review identified missing external challenges and a missing plain-model comparison. Codex updated the roadmap, checklist and development guidance after user approval. The next review should check subsequent chat changes and the private team brief. No testers have been recorded and no scores were generated.
+
+## 15 December 2026 · Task 02.1 research draft
+
+Codex checked the project chat previews and updated planning handover against merged PR #2. The handover supplied research leads only. Codex checked the 2023–2025 reports, parliamentary evidence, payslip guidance and TADM materials, then drafted [problem validation](problem-validation.md) and updated the [source register](sources.md). The review separates salary claims from wider employment disputes and identifies why filed claims cannot quantify undetected errors. The January example is illustrative. Student review and Git approval are pending.

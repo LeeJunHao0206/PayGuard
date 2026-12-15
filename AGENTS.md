@@ -2,6 +2,14 @@
 
 PayGuard is a two-student YAI Singapore University Quest 4 project. Read README.md, the roadmap and decision log first. Keep official documentation in English. Discuss major scope, platform and architecture decisions with both students. Record alternatives and reasons. Treat proposals as pending until approved.
 
+## Mandatory user review before Git actions
+
+Prepare and verify changes locally. Stop for the requesting user's review before committing, pushing, creating a pull request or merging. Present the branch, files including untracked additions, findings with source links, checks, decisions, limitations and proposed commit message. Wait for explicit approval covering each intended action and the reviewed changes. Approval to research or edit does not authorise publication. If the work changes materially, present the revised changes for review. Never infer approval from silence, a teammate's chat or an earlier task.
+
+## Source verification
+
+Open the original publication whenever available. Verify the publisher, date, applicable period, definitions, units, exceptions and exact passage supporting each material claim. Prefer official Singapore authorities and original research. Record direct accessible links, paragraph or table references, verification dates and limitations in docs/sources.md. Cross-check overlapping figures and explain conflicts. Label inferences and hypotheses separately. Flag or omit unsupported claims. Never use AI conversations, search snippets or generated citations as authoritative evidence.
+
 ## Project conversation continuity
 
 When resuming substantive PayGuard work, check new or updated conversations in the team's YAI Hackathon ChatGPT project when signed-in access is available. Compare them with the latest GitHub main, active branch and decision log. Check both original and branched discussions without counting shared history twice. If access fails, disclose the gap and continue independent work. Do not assume background monitoring or claim unseen updates were reviewed.

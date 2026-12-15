@@ -6,6 +6,8 @@ PayGuard aims to simplify this process through an AI-powered agent that cross-re
 
 ## Stage 02 · Problem validation in progress
 
+The [Task 02.1 research draft](docs/problem-validation.md) is ready for team review. It examines salary claims, supporting documents and a proposed check for mismatched overtime periods.
+
 Two-student University entry for YAI Singapore Season 26/27, Quest 4. The opening description is a working hypothesis. The team approved scope v1.0. Platform selection follows the remaining research. No agent tests have run.
 
 Start with the [roadmap](docs/project-roadmap.md). Review the [source register](docs/sources.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](docs/process-log.md).
