@@ -20,6 +20,10 @@ The user accepted a single nine-stage roadmap across ChatGPT and GitHub. Use Sta
 
 The [University summary](https://yai.sg/pack/university/ai-agents/) confirms the 20 cases, eight tricks, plain model comparison and two agent versions. Using V1 alone as the baseline would omit the control. Three outside testers challenge the agent separately. This leaves problem validation based on secondary research without surveys or interviews.
 
+## 15 December 2026 — source checks and user review
+
+The user requires verification against original sources and explicit approval of reviewed work before commits, pushes, pull request creation or merges. Local drafting remains separate from publication so the team can challenge evidence and correct errors first. See [AGENTS.md](../AGENTS.md).
+
 ## Open for team review
 
 - **Records.** The scope permits synthetic or anonymised data. Use synthetic examples exclusively for development and external challenges to minimise privacy risk.
