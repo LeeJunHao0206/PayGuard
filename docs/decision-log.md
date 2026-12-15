@@ -12,16 +12,18 @@ The team authorised Phase 1 documentation on a separate branch. Preserve the ori
 
 The user approved updating affected documents alongside each meaningful task. Deferring updates to the submission phase would make it harder to reconstruct evidence and decisions. Codex recorded the workflow in AGENTS.md for future sessions.
 
+## 15 December 2026 — scope and evaluation
+
+The team approved [scope v1.0](project-scope.md) in [2945810](https://github.com/LeeJunHao0206/PayGuard/commit/2945810). The earlier draft references are superseded. Scope approval establishes the boundaries. Supporting research and formal evaluation remain incomplete.
+
+The user accepted a single nine-stage roadmap across ChatGPT and GitHub. Use Stage 02 for targeted evidence review before selecting a platform. The earlier prototype was illustrative.
+
+The [University summary](https://yai.sg/pack/university/ai-agents/) confirms the 20 cases, eight tricks, plain model comparison and two agent versions. Using V1 alone as the baseline would omit the control. Three outside testers challenge the agent separately. This leaves problem validation based on secondary research without surveys or interviews.
+
 ## Open for team review
 
-The [scope draft](project-scope.md) was imported unchanged from main at `20033fa`. Its proposals remain open.
-
-- **Records.** Continue using synthetic records only while the draft's allowance for anonymised records is under review.
-- **Trick tests.** Check the private brief and team notes for the origin and definition of the eight proposed tests.
-- **Time savings.** Decide whether to retain the 50% target. Measuring it would require timing both methods on comparable cases with the same accuracy requirements.
-
-- **Population.** Starting with regular monthly-rated workers makes expected outcomes easier to verify. Including part-time and shift workers broadens reach but requires additional rule checks. Compare examples before deciding.
-- **Deductions.** Flag unexplained entries or assess selected categories if authoritative evidence supports them.
-- **Implementation.** Compare a prompt-only baseline with tool-assisted calculations in Phase 2. No platform selected.
+- **Records.** The scope permits synthetic or anonymised data. Use synthetic examples exclusively for development and external challenges to minimise privacy risk.
+- **Time savings.** Retain the 50% team target. Define comparable manual and assisted tasks, timing boundaries and equal accuracy criteria before measuring. Report unmeasured outcomes as such.
+- **Implementation.** Compare no-code, low-code and custom options in Stage 04. No platform or role assignment has been selected.
 
 For each future decision record the date, alternatives, evidence, trade-offs, student reviewers and outcome.

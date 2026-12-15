@@ -4,12 +4,12 @@ Workers in Singapore may struggle to identify salary discrepancies because relev
 
 PayGuard aims to simplify this process through an AI-powered agent that cross-references employment records against relevant MOM guidelines, identifies potential discrepancies, explains its findings with supporting evidence, and recommends appropriate next steps for human review.
 
-## Phase 1 · Research in progress
+## Stage 02 · Problem validation in progress
 
-Two-student University entry for YAI Singapore Season 26/27, Quest 4. The opening description is a working hypothesis. Scope and implementation remain open. No agent tests have run.
+Two-student University entry for YAI Singapore Season 26/27, Quest 4. The opening description is a working hypothesis. The team approved scope v1.0. Platform selection follows the remaining research. No agent tests have run.
 
-Start with the [research plan](docs/research-plan.md) and [source register](knowledge-base/sources.md). Review the [roadmap](docs/project-roadmap.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](process-log/README.md).
+Start with the [roadmap](docs/project-roadmap.md). Review the [source register](docs/sources.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](docs/process-log.md).
 
-Review the [MVP scope draft](docs/project-scope.md) alongside the [open decisions](docs/decision-log.md#open-for-team-review). The proposed success criteria are targets awaiting review.
+See the [approved scope](docs/project-scope.md) and [open decisions](docs/decision-log.md#open-for-team-review). The evaluation targets are team goals. Results will come from a shared 20-case comparison of the plain model, V1 and V2, plus a separate external challenge exercise.
 
 Use synthetic records only. Read [development instructions](AGENTS.md) before contributing.
