@@ -1,6 +1,15 @@
 # Process log
 
-Use the [official template](https://yai.sg/faq/) from the team materials for submission. University teams need at least five key dated entries and each member's own reflection.
+These working notes do not count automatically as official entries. Use the [official template](https://yai.sg/kit/YAI-Process-Log-Template.pdf) privately and follow the [submission checklist](competition-requirements.md).
+
+| Part | What the team should capture |
+| --- | --- |
+| A · pp. 1–2 | Team code privately, division, quest, one-sentence project and registered display names. Update all AI tools including discarded trials, models and tasks, helper roles and contributions, third-party sources and use. |
+| B · pp. 3–4 | At least five dated key tables. Record contributors, goal, idea origin, AI task and reason, expectation, input, output, student choice and rationale, checks, changes, surprises and help. Add evidence where possible. Keep original outputs privately. Short session notes are optional. |
+| C · p. 6 | Once at the end, answer C1 together about what you did and what you wish you had done. |
+| D · pp. 7–10 | Each student completes all sections independently in their own words. Required and unscored. |
+
+## Working notes
 
 While working, capture the actual date, contributor, question, alternatives considered, AI tools and models used, what each student decided, evidence or file links, observed outcome and next step. Keep failed attempts. Record only work that occurred.
 
@@ -21,3 +30,13 @@ Codex checked the project chat previews and updated planning handover against me
 ## 15 December 2026 · Task 02.2
 
 Codex reviewed the available discussions and main after PR #3. The roadmap keeps Stage 02 open. Codex prepared the [02.2 comparison](research/existing-solutions-analysis.md) and synthetic records. The MOM calculator returned S$180 for ten hours and S$108 for six. Different overtime periods rule out direct subtraction. ShiftWallet advertises delayed items, narrowing the proposed differentiation. Other tools were reviewed through publications only. Student review is pending. No formal agent tests ran.
+
+## 15 December 2026 · Task 02.3 preparation
+
+Codex checked the seven project chat previews. No new decision was apparent from the previews. PR #3 merged and the teammate's 02.2 PR was open. Codex compared the University summary, rules, FAQ, judging and resources pages with the official submission and log PDFs. The form labels University proof optional, but both members must provide it. The resulting checklist and testing procedure await team review. Registration, private brief and tester availability remain unverified. No invitations or test runs occurred.
+
+## 15 December 2026 · Review after PR #4 merged
+
+Codex checked the ten linked sources and recalculated the two recorded MOM observations from synthetic inputs. At S$18 per hour the ten-hour and six-hour amounts are S$180 and S$108. The possible S$72 difference applies only to aligned case A under K1 assumptions. B lacks matching overtime dates and C lacks coverage evidence. This was an arithmetic and document review, not a fresh live calculator run or student sign-off.
+
+Keep the novelty claim narrow. ShiftWallet advertises deferred pay handling. Test whether linking each finding to Singapore guidance and period-specific evidence adds value over a spreadsheet check. Use MOM and legislation for eligibility, since a vendor description alone cannot establish statutory coverage. The published examples are unsuitable as unseen cases.

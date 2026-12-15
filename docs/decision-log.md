@@ -24,10 +24,14 @@ The [University summary](https://yai.sg/pack/university/ai-agents/) confirms the
 
 The user requires verification against original sources and explicit approval of reviewed work before commits, pushes, pull request creation or merges. Local drafting remains separate from publication so the team can challenge evidence and correct errors first. See [AGENTS.md](../AGENTS.md).
 
+## 15 December 2026 — Stage 02 responsibilities
+
+The user assigned 02.2 to the teammate so the two research tasks can proceed in parallel. Both students retain responsibility for 02.3. Codex prepared the [testing plan](external-testing-plan.md) for review. Session dates, procedures and tester participation remain unconfirmed.
+
 ## Open for team review
 
 - **Records.** The scope permits synthetic or anonymised data. Use synthetic examples exclusively for development and external challenges to minimise privacy risk.
 - **Time savings.** Retain the 50% team target. Define comparable manual and assisted tasks, timing boundaries and equal accuracy criteria before measuring. Report unmeasured outcomes as such.
-- **Implementation.** Compare no-code, low-code and custom options in Stage 04. No platform or role assignment has been selected.
+- **Implementation.** Compare no-code, low-code and custom options in Stage 04. Platform selection and later-stage roles remain open.
 
 For each future decision record the date, alternatives, evidence, trade-offs, student reviewers and outcome.
