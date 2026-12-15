@@ -1,3 +1,0 @@
-Workers in Singapore may struggle to identify salary discrepancies because relevant information is spread across employment contracts, timesheets, payslips, and employment regulations. Although existing tools provide salary calculations and employment dispute assistance, workers may still need to manually reconcile multiple documents and establish supporting evidence.
-
-PayGuard aims to simplify this process through an AI-powered agent that cross-references employment records against relevant MOM guidelines, identifies potential discrepancies, explains its findings with supporting evidence, and recommends appropriate next steps for human review.
