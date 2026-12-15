@@ -14,6 +14,12 @@ The user approved updating affected documents alongside each meaningful task. De
 
 ## Open for team review
 
+The [scope draft](project-scope.md) was imported unchanged from main at `20033fa`. Its proposals remain open.
+
+- **Records.** Continue using synthetic records only while the draft's allowance for anonymised records is under review.
+- **Trick tests.** Check the private brief and team notes for the origin and definition of the eight proposed tests.
+- **Time savings.** Decide whether to retain the 50% target. Measuring it would require timing both methods on comparable cases with the same accuracy requirements.
+
 - **Population.** Starting with regular monthly-rated workers makes expected outcomes easier to verify. Including part-time and shift workers broadens reach but requires additional rule checks. Compare examples before deciding.
 - **Deductions.** Flag unexplained entries or assess selected categories if authoritative evidence supports them.
 - **Implementation.** Compare a prompt-only baseline with tool-assisted calculations in Phase 2. No platform selected.
