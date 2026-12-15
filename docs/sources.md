@@ -17,3 +17,18 @@ Reviewed 15 December 2026. These research notes are provisional. No statutory ca
 **Task 02.1 verification · 15 December 2026.** Checked S1–S9 against original publications. S1 summarises S6. Overlapping years provide consistency checks within the same reporting series. See the [analysis](problem-validation.md) for interpretation. Student review pending.
 
 For each proposed rule, add the effective period, required facts, conditions, exclusions, calculation and rounding where relevant, reviewer and unresolved questions. Cross-check applicable legislation via [Singapore Statutes Online](https://sso.agc.gov.sg/) in Stage 05.
+
+## Task 02.2 · Existing solutions
+
+Reviewed 15 December 2026. Numbers below correspond to the [02.2 comparison](research/existing-solutions-analysis.md) only. These are live pages. Publication dates and historical versions are not established. Only the MOM calculator was operated. Provider documentation describes intended workflows and store listings are developer claims. Singapore availability does not establish local compliance.
+
+1. [MOM · Monthly-rated overtime calculator, four prompts and result](https://www.mom.gov.sg/employment-practices/salary/calculate-overtime-pay)
+2. [TADM · Employee mediation, supporting documents](https://www.tal.sg/tadm/eservices/employees-file-employment-claim)
+3. [Talenox · Monthly payroll, steps 2–4 and payslips](https://help.talenox.com/en/articles/421859-process-payment-for-a-whole-month)
+4. [MOM · KETs verification, purpose and coverage](https://www.mom.gov.sg/employment-practices/contract-of-service/kets-verification-tool)
+5. [OpenAI · Data analysis, merging datasets](https://help.openai.com/en/articles/9213685-extracting-insights-with-chatgpt-data-analysis)
+6. [MOM · Itemised pay slips, items 5 and 9–11](https://www.mom.gov.sg/employment-practices/salary/itemised-payslips)
+7. [MOM · Hours of work, coverage and overtime calculation](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days)
+8. [ShiftCheck · Developer description, workflow and paid features](https://apps.apple.com/sg/app/shiftcheck-payslip-checker/id6760596764)
+9. [ShiftWallet · Developer description, deferred items and Pro features](https://apps.apple.com/sg/app/shiftwallet-payslip-hours/id6761481192)
+10. [Talenox · Singapore overtime rate formula](https://help.talenox.com/en/articles/7978073-overtime-rates-singapore)

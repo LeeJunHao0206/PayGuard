@@ -1,6 +1,6 @@
 # PayGuard roadmap
 
-**15 December 2026 · Task 02.1 awaiting review** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
+**15 December 2026 · Tasks 02.1 and 02.2 awaiting review** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
@@ -26,7 +26,7 @@ Update checkboxes after review. Link the evidence or commit, record blockers and
 
 - [x] **01.1 · Both** — Select PayGuard and record the [alternatives](decision-log.md). [Repository setup](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged.
 - [ ] **02.1 · A · Review pending** — Check the [research draft](problem-validation.md) against [S1–S9](sources.md). Verify the figures, TADM example and evidence limits. Discuss whether the January scenario correctly withholds a calculation. Record feedback before marking complete.
-- [ ] **02.2 · B** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Identify the gap PayGuard could test.
+- [ ] **02.2 · B · Review pending** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Review the [02.2 comparison](research/existing-solutions-analysis.md), reproduce both calculator values and check when to withhold a conclusion.
 - [ ] **02.3 · Both** — Check the team brief against the University summary and confirm registration. Arrange three external testers for Stage 07 using only synthetic scenarios. Record any differences privately.
 - [x] **03.1 · Both** — [Scope approved in 2945810](https://github.com/LeeJunHao0206/PayGuard/commit/2945810). Keep ordinary workday overtime within one period. Use mismatched periods to test requests for evidence. Reopen scope only if new evidence warrants it.
 
