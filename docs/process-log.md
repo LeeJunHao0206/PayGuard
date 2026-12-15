@@ -17,3 +17,7 @@ Codex reviewed seven project chats, including shared branch history, against Git
 ## 15 December 2026 · Task 02.1 research draft
 
 Codex checked the project chat previews and updated planning handover against merged PR #2. The handover supplied research leads only. Codex checked the 2023–2025 reports, parliamentary evidence, payslip guidance and TADM materials, then drafted [problem validation](problem-validation.md) and updated the [source register](sources.md). The review separates salary claims from wider employment disputes and identifies why filed claims cannot quantify undetected errors. The January example is illustrative. Student review and Git approval are pending.
+
+## 15 December 2026 · Task 02.2
+
+Codex reviewed the available discussions and main after PR #3. The roadmap keeps Stage 02 open. Codex prepared the [02.2 comparison](research/existing-solutions-analysis.md) and synthetic records. The MOM calculator returned S$180 for ten hours and S$108 for six. Different overtime periods rule out direct subtraction. ShiftWallet advertises delayed items, narrowing the proposed differentiation. Other tools were reviewed through publications only. Student review is pending. No formal agent tests ran.
