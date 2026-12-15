@@ -2,7 +2,7 @@
 
 Reviewed 15 December 2026. [Official sources Y1–Y7](sources.md#competition-sources) and [roadmap](project-roadmap.md). Status describes evidence in this repository. Pending means the team has not yet recorded verification here.
 
-**First check** — The [University summary](https://yai.sg/pack/university/ai-agents/) defers to the team's full challenge. The private brief, live submission form and registration status were unavailable. Compare them privately before freezing the plan. Record any changes without publishing the brief.
+**First check** — The [University summary](https://yai.sg/university/ai-agents/) defers to the team's full challenge. The private brief, live submission form and registration status were unavailable. Compare them privately before freezing the plan. Record any changes without publishing the brief.
 
 ## Mandatory checks
 

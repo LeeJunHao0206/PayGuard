@@ -40,3 +40,9 @@ Codex checked the seven project chat previews. No new decision was apparent from
 Codex checked the ten linked sources and recalculated the two recorded MOM observations from synthetic inputs. At S$18 per hour the ten-hour and six-hour amounts are S$180 and S$108. The possible S$72 difference applies only to aligned case A under K1 assumptions. B lacks matching overtime dates and C lacks coverage evidence. This was an arithmetic and document review, not a fresh live calculator run or student sign-off.
 
 Keep the novelty claim narrow. ShiftWallet advertises deferred pay handling. Test whether linking each finding to Singapore guidance and period-specific evidence adds value over a spreadsheet check. Use MOM and legislation for eligibility, since a vendor description alone cannot establish statutory coverage. The published examples are unsuitable as unseen cases.
+
+## 15 December 2026 · Stage 02 review after PR #5
+
+Codex linked the two research reports and clarified the synthetic [overtime log](research/timesheet.csv). Requested hours alone cannot establish hours worked. The revised fixture explicitly covers all January overtime. Independent arithmetic using worked hours reproduced S$180 and S$108. The S$72 comparison requires matching periods and known coverage. No new live calculator or agent run took place.
+
+Codex cross-checked the [University summary](https://yai.sg/university/ai-agents/), [rules](https://yai.sg/rules/) and [judging criteria](https://yai.sg/judging/). The submission and process log PDFs were unavailable for a fresh check. Retain the prior references and verify the form and template privately. Student review, registration, private brief and tester confirmations remain outstanding.

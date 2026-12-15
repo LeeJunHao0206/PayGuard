@@ -1,12 +1,12 @@
 # PayGuard roadmap
 
-**15 December 2026 · 02.2 research merged · 02.3 plan awaiting review** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
+**15 December 2026 · 02.1–02.3 drafts merged · Student review pending** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
 ## Where to start
 
-Task 02.1 merged in [PR #3](https://github.com/LeeJunHao0206/PayGuard/pull/3). The teammate’s [02.2 comparison](research/existing-solutions-analysis.md) merged in [PR #4](https://github.com/LeeJunHao0206/PayGuard/pull/4). Both students still need to check the results. Both students review the [checklist](competition-requirements.md) and [external testing plan](external-testing-plan.md). Other leads and dates are suggestions.
+Task 02.1 merged in [PR #3](https://github.com/LeeJunHao0206/PayGuard/pull/3). The teammate’s [02.2 comparison](research/existing-solutions-analysis.md) merged in [PR #4](https://github.com/LeeJunHao0206/PayGuard/pull/4). Both students still need to check the results. After [PR #5](https://github.com/LeeJunHao0206/PayGuard/pull/5), both students review the [checklist](competition-requirements.md) and [external testing plan](external-testing-plan.md). Other leads and dates are suggestions.
 
 | Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
@@ -26,8 +26,8 @@ Update checkboxes after review. Link the evidence or commit, record blockers and
 
 - [x] **01.1 · Both** — Select PayGuard and record the [alternatives](decision-log.md). [Repository setup](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged.
 - [ ] **02.1 · Research merged · Student review pending** — [Problem validation](problem-validation.md) and [sources](sources.md). Check the annual figures, TADM example and January scenario before closing the task.
-- [ ] **02.2 · Teammate · Student review pending** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Review the [comparison](research/existing-solutions-analysis.md), reproduce both calculator results and explain when to withhold a conclusion.
-- [ ] **02.3 · Both · Draft ready** — Review [C01–C12](competition-requirements.md) against the private brief, verify both registrations and locate the submission link. Confirm [RT01–RT03](external-testing-plan.md) privately. Keep open until verified. Actual sessions belong to 07.1.
+- [ ] **02.2 · Research merged · Student review pending** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Review the [comparison](research/existing-solutions-analysis.md), reproduce both calculator results and explain when to withhold a conclusion.
+- [ ] **02.3 · Both · Plan merged, confirmations pending** — Review [C01–C12](competition-requirements.md) against the private brief, verify both registrations and locate the submission link. Confirm [RT01–RT03](external-testing-plan.md) privately. Keep open until verified. Actual sessions belong to 07.1.
 - [x] **03.1 · Both** — [Scope approved in 2945810](https://github.com/LeeJunHao0206/PayGuard/commit/2945810). Keep ordinary workday overtime within one period. Use mismatched periods to test requests for evidence. Reopen scope only if new evidence warrants it.
 
 Before Stage 04, review the short problem statement, supporting links and limitations together. No interviews or surveys are planned for problem validation.

@@ -62,4 +62,4 @@ The [approved scope](project-scope.md) focuses on full-time, monthly-rated worke
 
 This secondary review used original MOM and TADM publications, checked on 15 December 2026. The [source register](sources.md) records locators and limits. No interviews, user studies or agent runs were conducted. The data cannot establish individual eligibility, hidden error prevalence, ease of use or the proposed 50% time saving.
 
-For team review, check the annual figures against the cited paragraphs and challenge the suggested response to the January example. Task 02.2 will compare existing solutions. Stage 05 will verify detailed policy rules before operational use.
+For team review, check the annual figures against the cited paragraphs and challenge the suggested response to the January example. [Task 02.2](research/existing-solutions-analysis.md) compares seven workflows. Its January example uses ten and six hours and reaches the same decision when the periods differ. Stage 05 will verify detailed policy rules before operational use.

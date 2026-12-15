@@ -39,7 +39,7 @@ Checked 15 December 2026 for [Task 02.3](competition-requirements.md). These are
 
 | ID | Official YAI source | Evidence and limits |
 | --- | --- | --- |
-| Y1 | [University Quest 4](https://yai.sg/pack/university/ai-agents/) · finished project and hand-in sections | Agent, guardrails, comparison, outside testers, user card and finalist time. Full challenge takes precedence. |
+| Y1 | [University Quest 4](https://yai.sg/university/ai-agents/) · project and “Shows” sections | Agent, guardrails, comparison, outside testers, user card and finalist time. Full challenge takes precedence. |
 | Y2 | [Season rules](https://yai.sg/rules/) · rules 1–10, 14 | Eligibility, age confirmations, work window, credits, submission deadlines, correction limits and optional sharing |
 | Y3 | [FAQ](https://yai.sg/faq/) · S-4 | Private challenge access after team confirmation. Keep the brief private. |
 | Y4 | [Submission guide](https://yai.sg/kit/YAI-Submission-Guide.pdf) · pp. 1–6 | Form fields, attachment limits, private link, introduction, log and privacy. Compare with the live form before sending. |
