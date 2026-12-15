@@ -1,0 +1,16 @@
+# Keep sensitive material outside this repository. These patterns provide a backup.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/private/
+/credentials/
+/real-documents/
+/competition-private/
+/holdout/
+
+# Local files
+.DS_Store
+Thumbs.db
+~$*
