@@ -1,6 +1,6 @@
 # PayGuard | Existing solutions and the overtime evidence gap
 
-**Task 02.2 · 15 December 2026 · Research for student review**
+**Task 02.2 · 15 December 2026 · Research accepted by both students**
 
 ## Decision for the team
 
@@ -87,7 +87,7 @@ For the later evaluation use fresh synthetic variants, hold model settings const
 
 **Proposed wording for the team.** A worker checking January overtime may have a January salary slip that reports December overtime. PayGuard aims to show which records can be compared, identify missing evidence and explain a possible discrepancy against Singapore guidance for human review.
 
-**Review gate.** Both students should reproduce the two calculator values, independently classify B and C, and decide whether the remaining commercial-tool uncertainty requires a live trial. Cross-check with 02.1 and complete 02.3 separately. No team approval, phase change or platform selection is recorded.
+**Review status.** Both students accepted the findings. The team has not reported independent reruns by each student. Commercial product behaviour remains unverified. Task 02.3 and platform selection remain open.
 
 ## Source register
 

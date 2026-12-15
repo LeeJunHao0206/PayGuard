@@ -12,7 +12,9 @@ The [University Quest summary](https://yai.sg/university/ai-agents/) requires th
 
 ## Preparation · 02.3
 
-- [ ] Both students check the full brief, registration and evidence requirements privately. Adjust this plan if needed.
+The team reports registration complete and has potential testers in mind. No participation or time slot has been confirmed.
+
+- [ ] Both students check the full brief and evidence requirements privately. Adjust this plan if needed.
 - [ ] Agree on three willing non-members. Prefer adults outside the project and other competing teams to reduce conflicts. Technical experience is optional. No invitations have been sent as part of this task.
 - [ ] Explain voluntary participation, what will be retained, who will see it and how to stop. Obtain permission before recording or sharing anything. Keep contact and scheduling details outside Git.
 - [ ] Slot RT01 · participant and time unconfirmed.

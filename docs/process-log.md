@@ -46,3 +46,9 @@ Keep the novelty claim narrow. ShiftWallet advertises deferred pay handling. Tes
 Codex linked the two research reports and clarified the synthetic [overtime log](research/timesheet.csv). Requested hours alone cannot establish hours worked. The revised fixture explicitly covers all January overtime. Independent arithmetic using worked hours reproduced S$180 and S$108. The S$72 comparison requires matching periods and known coverage. No new live calculator or agent run took place.
 
 Codex cross-checked the [University summary](https://yai.sg/university/ai-agents/), [rules](https://yai.sg/rules/) and [judging criteria](https://yai.sg/judging/). The submission and process log PDFs were unavailable for a fresh check. Retain the prior references and verify the form and template privately. Student review, registration, private brief and tester confirmations remain outstanding.
+
+## 15 December 2026 · Team update after PR #6
+
+A team member reported that both students accepted each other’s research and registration is complete. Codex recorded 02.1 and 02.2 as accepted. This records the team decision only. No additional student test runs or formal GitHub reviews are inferred.
+
+Task 02.3 stays open. The team knows whom to approach. Confirm availability for RT01–RT03 privately and check the private brief and submission link. Keep identities and registration records outside Git.

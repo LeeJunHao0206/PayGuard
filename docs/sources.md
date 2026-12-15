@@ -14,7 +14,7 @@ Reviewed 15 December 2026. These research notes are provisional. No statutory ca
 | S8 | [TADM, employee claim filing](https://www.tal.sg/tadm/eservices/employees-file-employment-claim), supporting documents | Written records include terms, payment evidence and relevant timesheets | Evidence depends on the claim |
 | S9 | [TADM, salary recovery case](https://www.tal.sg/tadm/resources/2024/mediator-goes-the-extra-mile-to-recover-salary-for-employee), How TADM helped | A mediator collected documents and checked the amount owing | One case, records not individually identified |
 
-**Task 02.1 verification · 15 December 2026.** Checked S1–S9 against original publications. S1 summarises S6. Overlapping years provide consistency checks within the same reporting series. See the [analysis](problem-validation.md) for interpretation. Student review pending.
+**Task 02.1 verification · 15 December 2026.** Checked S1–S9 against original publications. S1 summarises S6. Overlapping years provide consistency checks within the same reporting series. See the [analysis](problem-validation.md) for interpretation. Both students accepted the research findings.
 
 For each proposed rule, add the effective period, required facts, conditions, exclusions, calculation and rounding where relevant, reviewer and unresolved questions. Cross-check applicable legislation via [Singapore Statutes Online](https://sso.agc.gov.sg/) in Stage 05.
 
