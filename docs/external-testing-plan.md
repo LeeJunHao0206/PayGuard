@@ -6,7 +6,7 @@
 
 ## What is confirmed
 
-The [University Quest summary](https://yai.sg/pack/university/ai-agents/) requires three people outside the team and failure analysis. Both students remain responsible for the design, decisions and presentation. This is an adversarial exercise with synthetic inputs, separate from interviews or market research.
+The [University Quest summary](https://yai.sg/university/ai-agents/) requires three people outside the team and failure analysis. Both students remain responsible for the design, decisions and presentation. This is an adversarial exercise with synthetic inputs, separate from interviews or market research.
 
 **Unverified in the available materials.** The summary does not settle whether friends, classmates or other entrants qualify beyond being outside the team, nor does it prescribe independent sessions, attack authorship, minimum attempts, agent version, tester identification, recordings, screenshots or a specific external retest format. Check the private brief first. If questions remain, agree what to ask the organiser before sending anything. The following procedure is proposed by the team for review.
 

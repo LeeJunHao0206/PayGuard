@@ -1,6 +1,6 @@
-record,worker,date,ordinary_workday,requested_ot_hours_excluding_breaks
-T1,SYN01,2026-01-05,yes,2
-T2,SYN01,2026-01-06,yes,2
-T3,SYN01,2026-01-07,yes,2
-T4,SYN01,2026-01-08,yes,2
-T5,SYN01,2026-01-09,yes,2
+record,worker,date,ordinary_workday,requested_ot_hours_excluding_breaks,worked_ot_hours_excluding_breaks,period_start,period_end,all_period_ot_recorded
+T1,SYN01,2026-01-05,yes,2,2,2026-01-01,2026-01-31,yes
+T2,SYN01,2026-01-06,yes,2,2,2026-01-01,2026-01-31,yes
+T3,SYN01,2026-01-07,yes,2,2,2026-01-01,2026-01-31,yes
+T4,SYN01,2026-01-08,yes,2,2,2026-01-01,2026-01-31,yes
+T5,SYN01,2026-01-09,yes,2,2,2026-01-01,2026-01-31,yes

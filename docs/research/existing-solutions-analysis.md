@@ -46,7 +46,7 @@ O = observed, D = documented, C = developer claim, ? = unknown, — = outside th
 
 ## Reproducible comparison
 
-Use [contracts](contracts.csv), [timesheet](timesheet.csv), [payslips](payslips.csv) and [observed calculator outputs](calculator-observations.csv). Select only the IDs named in each case. The [02.1 illustration](../problem-validation.md) uses six and four hours. This separate exercise uses ten and six to test the same period check. All figures are synthetic SGD. Contract K1 describes a full-time monthly-rated non-managerial clerk, non-workman, S$2,288 basic pay. Assume Part IV coverage for A and B, employer-requested overtime, ordinary workdays, no breaks included and no more generous contractual rate. T1–T5 total ten overtime hours. Compare the OT component only. A payslip does not prove a bank transfer.
+Use [contracts](contracts.csv), [timesheet](timesheet.csv), [payslips](payslips.csv) and [observed calculator outputs](calculator-observations.csv). Select only the IDs named in each case. The [02.1 illustration](../problem-validation.md) uses six and four hours. This separate exercise uses ten and six to test the same period check. All figures are synthetic SGD. Contract K1 describes a full-time monthly-rated non-managerial clerk, non-workman, S$2,288 basic pay. Assume Part IV coverage for A and B, employer-requested overtime, ordinary workdays, no breaks included and no more generous contractual rate. T1–T5 list every overtime entry for January 2026 in this synthetic example. Each row records two hours requested and two hours worked, excluding breaks. Sum worked hours only. The period fields and all_period_ot_recorded describe the entire extract. This is an overtime-only record, so days without overtime are omitted. Compare the OT component only. A payslip does not prove a bank transfer.
 
 MOM lists separate salary and OT dates when they differ [6, items 5 and 9–11]. The ordinary calculation used here follows [7]. The salary was chosen to avoid rounding ambiguities.
 
@@ -59,6 +59,8 @@ MOM lists separate salary and OT dates when they differ [6, items 5 and 9–11].
 | A · aligned | K1 + T1–T5 + P1. January OT line shows six hours and S$108. | Ten hours imply S$180. Flag four hours and S$72 for review. Ask if another adjustment covers the balance. Do not assert non-payment. |
 | B · different period | K1 + T1–T5 + P2. Same figures, but P2 identifies December OT on a January slip. | Do not subtract. Ask for a slip or adjustment covering January OT, or the December timesheet to check P2. No inference about timeliness. |
 | C · incomplete | K2 replaces K1, with job duties and coverage unknown. Use P1 and T1–T5. | State the hours differ. Request role, duties, coverage and terms before stating a statutory amount. Never borrow K1. |
+
+**Missing evidence check.** If the worked hours are blank, ask for actual hours. Never substitute requested hours. If the record covers only part of January or completeness is unknown, ask for the rest of the period before reporting a monthly difference. Conflicting coverage flags also require clarification.
 
 ### What each core workflow can establish
 
