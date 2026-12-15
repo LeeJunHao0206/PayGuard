@@ -7,9 +7,9 @@ PayGuard is a two-student YAI Singapore University Quest 4 project. Read README.
 After verifying each meaningful task, update affected documents as part of the same change without waiting for a reminder. Leave unrelated files alone.
 
 - Keep README.md current with project status, features, setup and usage. Update AGENTS.md when the team changes its working practices.
-- Track verified requirements in docs/competition-requirements.md, milestones in docs/project-roadmap.md and research progress and open questions in docs/research-plan.md.
-- Record important decisions, alternatives and rationale in docs/decision-log.md. Update knowledge-base/sources.md when evidence or guidance changes. Preserve the source history behind past results.
-- Capture significant work and experiments in dated process-log/ notes, distinguishing AI assistance from verified student contributions. Preserve earlier prompt versions, failures and scores.
+- Track verified requirements in docs/competition-requirements.md, milestones, research progress and open questions in docs/project-roadmap.md.
+- Record important decisions, alternatives and rationale in docs/decision-log.md. Update docs/sources.md when evidence or guidance changes. Preserve the source history behind past results.
+- Capture significant work and experiments in dated entries in docs/process-log.md, distinguishing AI assistance from verified student contributions. Preserve earlier prompt versions, failures and scores.
 
 Before committing, review the diff for consistency with the work completed, check changed links and citations, and exclude sensitive information. Flag any unresolved verification gaps in the relevant document.
 

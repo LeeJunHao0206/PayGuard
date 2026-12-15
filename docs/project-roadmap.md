@@ -7,7 +7,7 @@
 ## Start here
 
 1. **Together** — Choose who takes A and B. Review the private brief for P1.2. Keep working on public research if access is pending.
-2. **A** — Start P1.3 with the [salary claims data](../knowledge-base/sources.md). Find a TADM example showing which documents a worker needs and what each establishes.
+2. **A** — Start P1.3 with the [salary claims data](sources.md). Find a TADM example showing which documents a worker needs and what each establishes.
 3. **B** — Start P1.4 with one ordinary working-day overtime example. Identify the employment facts needed before a calculation is possible.
 4. **Next meeting** — Swap sources, challenge one assumption each and record unresolved questions in the [decision log](decision-log.md).
 
@@ -17,7 +17,7 @@ Dates and leads are proposed. A and B are placeholders for the two students. The
 
 - Pick a task by ID. Mark it in progress, then link the output or commit beside the task when ready for review. Check it off after verification.
 - For blocked work, record what is missing and who will follow up. Revise dates together if needed.
-- At the end of each session, update this page and the [process log](../process-log/README.md) with actual work, decisions, failures and AI assistance. Keep private materials outside Git.
+- At the end of each session, update this page and the [process log](process-log.md) with actual work, decisions, failures and AI assistance. Keep private materials outside Git.
 
 | Milestone | Target | Status | Evidence needed to move on |
 | --- | --- | --- | --- |
@@ -29,13 +29,13 @@ Dates and leads are proposed. A and B are placeholders for the two students. The
 
 ## P1 · Research and validation
 
-Use the [research plan](research-plan.md) for methods. Separate verified facts, hypotheses and recommendations.
+Use secondary research and synthetic records only. Link findings to the [source register](sources.md) and record disagreements. Separate verified facts, hypotheses and recommendations.
 
 - [x] **P1.1 · 15 Dec · Repository setup.** [PR #1](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged the documentation and draft scope.
 - [ ] **P1.2 · 15–16 Dec · Both · Competition requirements.** Public rules reviewed. Check the private brief for test count, scoreboard format, demo restrictions and log template. Update the [checklist](competition-requirements.md) and confirm team registration before 2 Jan.
 - [ ] **P1.3 · 15–16 Dec · A · Problem validation.** Initial statistics recorded. Write a problem statement with dated figures, an example of evidence needed and limits on what claim statistics establish. Explain which steps need document interpretation and which need arithmetic.
-- [ ] **P1.4 · 15–18 Dec · B · Regulatory research.** Build a table of coverage, exclusions, basic pay, normal hours, breaks, overtime, deductions and pay periods. Link each rule to official guidance and legislation with dates and required facts. A independently recalculates a supported example and checks a case with missing eligibility evidence.
-- [ ] **P1.5 · 17–18 Dec · A · Existing solutions.** Compare MOM calculators, TADM guidance and a payroll tool using the same synthetic period mismatch. Record inputs, outputs, evidence links and unknown capabilities. Identify the gap PayGuard can test.
+- [ ] **P1.4 · 15–18 Dec · B · Regulatory research.** Build a table of coverage, exclusions, basic pay, normal hours, breaks, overtime, deductions and pay periods. Include a field map for matching contract, timesheet and payslip dates and a missing-evidence checklist. Link each rule to official guidance and legislation with dates and required facts. A independently recalculates a supported example and checks a case with missing eligibility evidence.
+- [ ] **P1.5 · 17–18 Dec · A · Existing solutions.** Compare MOM calculators, TADM guidance and a payroll tool using a January timesheet and a January payslip covering December overtime. Check whether each tool requests the missing January overtime record. This scenario is untested. Record inputs, outputs, evidence links and unknown capabilities. Identify the gap PayGuard can test.
 - [ ] **P1.6 · 19 Dec · Both · Scope review.** Review the [draft](project-scope.md) against P1.2–P1.5. Agree on the worker group, supported payments, exclusions and when to request evidence. Resolve synthetic data policy, proposed eight tests and timing target. Keep using synthetic records only. Record decisions and rationale.
 
 **Checkpoint** — Both students can explain one supported case and one case where PayGuard should withhold a calculation. Record approval before P2.

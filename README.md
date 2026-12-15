@@ -8,7 +8,7 @@ PayGuard aims to simplify this process through an AI-powered agent that cross-re
 
 Two-student University entry for YAI Singapore Season 26/27, Quest 4. The opening description is a working hypothesis. Scope and implementation remain open. No agent tests have run.
 
-Start with the [research plan](docs/research-plan.md) and [source register](knowledge-base/sources.md). Review the [roadmap](docs/project-roadmap.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](process-log/README.md).
+Start with the [roadmap](docs/project-roadmap.md). Review the [source register](docs/sources.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](docs/process-log.md).
 
 Review the [MVP scope draft](docs/project-scope.md) alongside the [open decisions](docs/decision-log.md#open-for-team-review). The proposed success criteria are targets awaiting review.
 
