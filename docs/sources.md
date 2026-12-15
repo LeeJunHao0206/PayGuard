@@ -32,3 +32,17 @@ Reviewed 15 December 2026. Numbers below correspond to the [02.2 comparison](res
 8. [ShiftCheck · Developer description, workflow and paid features](https://apps.apple.com/sg/app/shiftcheck-payslip-checker/id6760596764)
 9. [ShiftWallet · Developer description, deferred items and Pro features](https://apps.apple.com/sg/app/shiftwallet-payslip-hours/id6761481192)
 10. [Talenox · Singapore overtime rate formula](https://help.talenox.com/en/articles/7978073-overtime-rates-singapore)
+
+## Competition sources
+
+Checked 15 December 2026 for [Task 02.3](competition-requirements.md). These are competition references only. The private team brief and individual submission form were not reviewed.
+
+| ID | Official YAI source | Evidence and limits |
+| --- | --- | --- |
+| Y1 | [University Quest 4](https://yai.sg/pack/university/ai-agents/) · finished project and hand-in sections | Agent, guardrails, comparison, outside testers, user card and finalist time. Full challenge takes precedence. |
+| Y2 | [Season rules](https://yai.sg/rules/) · rules 1–10, 14 | Eligibility, age confirmations, work window, credits, submission deadlines, correction limits and optional sharing |
+| Y3 | [FAQ](https://yai.sg/faq/) · S-4 | Private challenge access after team confirmation. Keep the brief private. |
+| Y4 | [Submission guide](https://yai.sg/kit/YAI-Submission-Guide.pdf) · pp. 1–6 | Form fields, attachment limits, private link, introduction, log and privacy. Compare with the live form before sending. |
+| Y5 | [Process log template](https://yai.sg/kit/YAI-Process-Log-Template.pdf) · pp. 1–10 | Parts A–D. The filled example is illustrative. |
+| Y6 | [Judging](https://yai.sg/judging/) · criteria table | Weights, scoring evidence and completeness cap |
+| Y7 | [Resources](https://yai.sg/resources/) · tool credits | Credit tools and models in both introduction and log. Partner offers are optional. |

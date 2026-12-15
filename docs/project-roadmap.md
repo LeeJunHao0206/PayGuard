@@ -1,12 +1,12 @@
 # PayGuard roadmap
 
-**15 December 2026 · Tasks 02.1 and 02.2 awaiting review** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
+**15 December 2026 · 02.2 research merged · 02.3 plan awaiting review** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
 ## Where to start
 
-Choose A and B together. These are suggested leads and dates. Review the [02.1 findings](problem-validation.md) before closing the task. Both confirm registration and the team brief in 02.3. Swap evidence before selecting a platform.
+Task 02.1 merged in [PR #3](https://github.com/LeeJunHao0206/PayGuard/pull/3). The teammate’s [02.2 comparison](research/existing-solutions-analysis.md) merged in [PR #4](https://github.com/LeeJunHao0206/PayGuard/pull/4). Both students still need to check the results. Both students review the [checklist](competition-requirements.md) and [external testing plan](external-testing-plan.md). Other leads and dates are suggestions.
 
 | Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
@@ -25,9 +25,9 @@ Update checkboxes after review. Link the evidence or commit, record blockers and
 ## 01–03 · Establish the problem and boundaries
 
 - [x] **01.1 · Both** — Select PayGuard and record the [alternatives](decision-log.md). [Repository setup](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged.
-- [ ] **02.1 · A · Review pending** — Check the [research draft](problem-validation.md) against [S1–S9](sources.md). Verify the figures, TADM example and evidence limits. Discuss whether the January scenario correctly withholds a calculation. Record feedback before marking complete.
-- [ ] **02.2 · B · Review pending** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Review the [02.2 comparison](research/existing-solutions-analysis.md), reproduce both calculator values and check when to withhold a conclusion.
-- [ ] **02.3 · Both** — Check the team brief against the University summary and confirm registration. Arrange three external testers for Stage 07 using only synthetic scenarios. Record any differences privately.
+- [ ] **02.1 · Research merged · Student review pending** — [Problem validation](problem-validation.md) and [sources](sources.md). Check the annual figures, TADM example and January scenario before closing the task.
+- [ ] **02.2 · Teammate · Student review pending** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Review the [comparison](research/existing-solutions-analysis.md), reproduce both calculator results and explain when to withhold a conclusion.
+- [ ] **02.3 · Both · Draft ready** — Review [C01–C12](competition-requirements.md) against the private brief, verify both registrations and locate the submission link. Confirm [RT01–RT03](external-testing-plan.md) privately. Keep open until verified. Actual sessions belong to 07.1.
 - [x] **03.1 · Both** — [Scope approved in 2945810](https://github.com/LeeJunHao0206/PayGuard/commit/2945810). Keep ordinary workday overtime within one period. Use mismatched periods to test requests for evidence. Reopen scope only if new evidence warrants it.
 
 Before Stage 04, review the short problem statement, supporting links and limitations together. No interviews or surveys are planned for problem validation.
@@ -51,7 +51,7 @@ Before Stage 04, review the short problem statement, supporting links and limita
 
 ## 07 · Challenge, improve and evaluate
 
-- [ ] **07.1 · B · 27–29 Dec** — Group V1 failures by cause. Have three people outside the team independently challenge the agent. Record anonymised attempts, outcomes and fixes separately from the frozen cases. Allow original challenges and avoid sharing answer keys.
+- [ ] **07.1 · B · 27–29 Dec** — Group V1 failures by cause. Follow the [external testing plan](external-testing-plan.md). Have three people outside the team independently challenge the agent. Record anonymised attempts, outcomes and fixes separately from the frozen cases. Allow original challenges and avoid sharing answer keys.
 - [ ] **07.2 · A · 30 Dec–1 Jan** — Tie V2 changes to observed failures. Rerun all 20 cases, then replay external failures separately. Check regressions and whether valid new evidence changes the result. Save each version. V3 is optional.
 - [ ] **07.3 · Both · 2 Jan** — Complete one table with case ID, trick flag, expected result, plain model, V1, V2, evidence and explanation. Check 60 case/configuration results before repeats. Report totals, eight-trick scores, remaining failures and trade-offs. Keep any extra version separate.
 - [ ] **07.4 · Both · 3 Jan** — Freeze the selected agent. Evaluate additional unseen cases separately. Preserve outputs and limitations. Each student reproduces one score and explains a failure. Never reuse exposed cases as unseen.
@@ -59,10 +59,10 @@ Before Stage 04, review the short problem statement, supporting links and limita
 ## 08 · Document and demonstrate
 
 - [ ] **08.1 · A · 4 Jan** — Prepare an accessible demo with a correct payment, a potential discrepancy, missing evidence and a real before/after trick test. Prepare a fallback. Write a user card covering supported inputs, limits, privacy, human checks and where to seek help.
-- [ ] **08.2 · B · 5 Jan** — Reconcile README, short English introduction, specification, scoreboard, failure analysis and credits with actual results. Transfer five or more genuine dated entries into the official table. Each member writes their own reflection.
-- [ ] **08.3 · Both · 6 Jan** — Rehearse both roles. Check judge access outside team accounts, remove private data and verify the submission checklist.
+- [ ] **08.2 · B · 5 Jan** — Reconcile README, short English introduction, specification, scoreboard, failure analysis and credits with actual results. Complete Part A, at least five genuine Part B tables and team answer C1 in the official template. Each member writes their own reflection.
+- [ ] **08.3 · Both · 6 Jan** — Rehearse both roles. Test the required project or demo link while signed out, remove private data and verify the submission checklist.
 
 ## 09 · Submit and confirm
 
-- [ ] **09.1 · Both · 7 Jan** — Submit through the official form, including each member’s eligibility proof with ID numbers covered. Keep confirmation private. Verify the latest receipt after any correction.
+- [ ] **09.1 · Both · 7 Jan** — Follow [form fields 1–14](competition-requirements.md#submission-walkthrough) and submit through the emailed link, including each member’s eligibility proof with ID numbers covered. Keep confirmation private. Verify the latest receipt after any correction.
 - [ ] **09.2 · Only if shortlisted** — Prepare a 10-minute presentation and practise 3 minutes of questions together.
