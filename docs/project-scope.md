@@ -1,6 +1,6 @@
 # PayGuard — Project Scope
 
-**Version:** 1.0 (Draft)  
+**Version:** 1.0 (Approved)  
 **Date:** 15 December 2026
 
 ## Project Objective

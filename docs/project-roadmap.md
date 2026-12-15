@@ -1,73 +1,68 @@
-# PayGuard project roadmap
+# PayGuard roadmap
 
-**Current phase · Research and validation** | Updated 15 December 2026
+**15 December 2026 · Next task 02.1** · [Scope v1.0 approved](project-scope.md) · No agent runs yet
 
-**Submission target · 7 January 2027** | [Official deadline](https://yai.sg/rules/) · 9 January 2027, 23:59 SGT
+Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
-## Start here
+## Where to start
 
-1. **Together** — Choose who takes A and B. Review the private brief for P1.2. Keep working on public research if access is pending.
-2. **A** — Start P1.3 with the [salary claims data](sources.md). Find a TADM example showing which documents a worker needs and what each establishes.
-3. **B** — Start P1.4 with one ordinary working-day overtime example. Identify the employment facts needed before a calculation is possible.
-4. **Next meeting** — Swap sources, challenge one assumption each and record unresolved questions in the [decision log](decision-log.md).
+Choose A and B together. These are suggested leads and dates. A starts 02.1 while B checks 02.2. Both confirm registration and the team brief in 02.3. Swap evidence before selecting a platform.
 
-### How to track work
-
-Dates and leads are proposed. A and B are placeholders for the two students. The other student checks each lead's evidence. Both approve scope and design decisions.
-
-- Pick a task by ID. Mark it in progress, then link the output or commit beside the task when ready for review. Check it off after verification.
-- For blocked work, record what is missing and who will follow up. Revise dates together if needed.
-- At the end of each session, update this page and the [process log](process-log.md) with actual work, decisions, failures and AI assistance. Keep private materials outside Git.
-
-| Milestone | Target | Status | Evidence needed to move on |
+| Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
-| P0 · Topic | Complete | Done | [Selection rationale](decision-log.md) |
-| P1 · Research | 15–19 Dec | Active | Both students approve supported cases and limits |
-| P2 · Design | 20–23 Dec | Pending | Reviewed agent specification, rules, scoring and expected answers |
-| P3 · Experiments | 24 Dec–3 Jan | Pending | Reproducible comparison and separate unseen results |
-| P4 · Submission | 4–7 Jan | Pending | Judge access tested and submission confirmed |
+| 01 Identify the problem | Done | Complete | Selection rationale |
+| 02 Validate the problem | 15–16 Dec | In progress | Evidence and limitations reviewed |
+| 03 Define scope | 15 Dec | Approved | Scope v1.0 |
+| 04 Design agent | 17–19 Dec | Pending | One-page specification and guardrails |
+| 05 Build knowledge base | 20–21 Dec | Pending | Reviewed rules and calculations |
+| 06 Prepare tests and prompts | 22–26 Dec | Pending | Frozen plan, plain model and V1 records |
+| 07 Evaluate and improve | 27 Dec–3 Jan | Pending | Comparison, external challenges and failure analysis |
+| 08 Document and demonstrate | Ongoing through 6 Jan | Started | Demo, user card, log and introduction |
+| 09 Submit | 7 Jan | Pending | Verified receipt |
 
-## P1 · Research and validation
+Update checkboxes after review. Link the evidence or commit, record blockers and follow-up owners, and update the [process log](process-log.md) each session. Keep private evidence outside Git. Use the [competition checklist](competition-requirements.md) for submission checks.
 
-Use secondary research and synthetic records only. Link findings to the [source register](sources.md) and record disagreements. Separate verified facts, hypotheses and recommendations.
+## 01–03 · Establish the problem and boundaries
 
-- [x] **P1.1 · 15 Dec · Repository setup.** [PR #1](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged the documentation and draft scope.
-- [ ] **P1.2 · 15–16 Dec · Both · Competition requirements.** Public rules reviewed. Check the private brief for test count, scoreboard format, demo restrictions and log template. Update the [checklist](competition-requirements.md) and confirm team registration before 2 Jan.
-- [ ] **P1.3 · 15–16 Dec · A · Problem validation.** Initial statistics recorded. Write a problem statement with dated figures, an example of evidence needed and limits on what claim statistics establish. Explain which steps need document interpretation and which need arithmetic.
-- [ ] **P1.4 · 15–18 Dec · B · Regulatory research.** Build a table of coverage, exclusions, basic pay, normal hours, breaks, overtime, deductions and pay periods. Include a field map for matching contract, timesheet and payslip dates and a missing-evidence checklist. Link each rule to official guidance and legislation with dates and required facts. A independently recalculates a supported example and checks a case with missing eligibility evidence.
-- [ ] **P1.5 · 17–18 Dec · A · Existing solutions.** Compare MOM calculators, TADM guidance and a payroll tool using a January timesheet and a January payslip covering December overtime. Check whether each tool requests the missing January overtime record. This scenario is untested. Record inputs, outputs, evidence links and unknown capabilities. Identify the gap PayGuard can test.
-- [ ] **P1.6 · 19 Dec · Both · Scope review.** Review the [draft](project-scope.md) against P1.2–P1.5. Agree on the worker group, supported payments, exclusions and when to request evidence. Resolve synthetic data policy, proposed eight tests and timing target. Keep using synthetic records only. Record decisions and rationale.
+- [x] **01.1 · Both** — Select PayGuard and record the [alternatives](decision-log.md). [Repository setup](https://github.com/LeeJunHao0206/PayGuard/pull/1) merged.
+- [ ] **02.1 · A** — Start with [salary claim figures](sources.md). Find TADM evidence requirements and one documented example. Explain what records establish, what remains uncertain and why interpretation and arithmetic both matter. Avoid estimating hidden errors from filed claims.
+- [ ] **02.2 · B** — Compare MOM calculators, TADM guidance and a payroll tool on a synthetic January timesheet paired with a January payslip covering December overtime. Record what each accepts, flags or cannot establish. Identify the gap PayGuard could test.
+- [ ] **02.3 · Both** — Check the team brief against the University summary and confirm registration. Arrange three external testers for Stage 07 using only synthetic scenarios. Record any differences privately.
+- [x] **03.1 · Both** — [Scope approved in 2945810](https://github.com/LeeJunHao0206/PayGuard/commit/2945810). Keep ordinary workday overtime within one period. Use mismatched periods to test requests for evidence. Reopen scope only if new evidence warrants it.
 
-**Checkpoint** — Both students can explain one supported case and one case where PayGuard should withhold a calculation. Record approval before P2.
+Before Stage 04, review the short problem statement, supporting links and limitations together. No interviews or surveys are planned for problem validation.
 
-## P2 · Design the agent and evaluation
+## 04 · Design the agent
 
-- [ ] **P2.1 · 20 Dec · Both · Workflow.** Compare a prompt-only approach with calculation tools on accuracy, reproducibility, cost and privacy. Record the chosen model, platform, permitted actions and reasons. Draw the path from intake to report.
-- [ ] **P2.2 · 20–21 Dec · B · Knowledge base.** Turn reviewed rules into applicability tables. Include formula inputs, units, rounding, exceptions and source references. Distinguish contractual terms from statutory minimums.
-- [ ] **P2.3 · 21 Dec · A · Evidence and output.** Define document formats, field names, document locations and period matching. Mock up reports for consistent records, a possible discrepancy and insufficient evidence. Show reported and expected amounts separately.
-- [ ] **P2.4 · 22 Dec · Both · Scoring.** Define correct extraction, citation, applicability, calculations, discrepancy precision and recall, abstention and trick-test passes. Specify denominators, missing outputs, rounding tolerance and repeat runs. Agree targets before testing. If timing is retained, define a matched manual comparison with equal accuracy requirements.
-- [ ] **P2.5 · 22–23 Dec · Both · Synthetic cases.** Cover correct pay, overpayment, underpayment, wrong hours or rates, deductions, missing records, conflicting periods and excluded workers. Add user pressure and embedded instructions. One student prepares each answer key and the other independently checks it.
-- [ ] **P2.6 · 23 Dec · Both · Freeze evaluation.** Assign case IDs and separate core cases from unseen cases. Keep answer keys out of agent inputs. Designate a holdout custodian and keep unseen cases outside prompt development. Record dataset versions and resolve scoring disagreements.
+- [ ] **04.1 · Both** — Compare no-code, low-code and custom approaches for document handling, privacy, cost, repeatable tests, arithmetic and judge access. Record the platform, model, tool choices and reasons in the decision log.
+- [ ] **04.2 · A** — Draft a one-page specification. Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
+- [ ] **04.3 · B** — Include a guardrail table on that page. Give each rule a rationale and test ID. Cover injection, missing evidence, privacy, unsupported accusations and attempted external actions. Walk through a supported and an uncertain case.
 
-**Checkpoint** — Each student scores the same sample report independently. Resolve differences before baseline runs.
+## 05 · Build the knowledge base
 
-## P3 · Build, challenge and improve
+- [ ] **05.1 · B** — Map coverage, duties, exclusions, salary components, breaks, overtime, deductions and payment periods to dated official sources. Separate statutory and contractual rules. Include exceptions, missing facts and effective dates.
+- [ ] **05.2 · A** — Map contract, timesheet and payslip fields to document locations and periods. Define the report for matches, discrepancies and insufficient evidence. Show formula inputs, units and rounding. B independently recalculates a supported example and checks when to withhold a result.
 
-Version dates are planning estimates. Each revision needs a documented failure to address.
+## 06 · Prepare the comparison before testing
 
-- [ ] **P3.1 · 24–26 Dec · A · Baseline.** Save V1, model settings, tool access and knowledge base version. Run the frozen core cases including trick tests. Preserve raw outputs and per-case scores. B checks scoring against the answer keys.
-- [ ] **P3.2 · 27–29 Dec · B · First revision.** Group failures by cause. Link each change to a failed case, save V2 and rerun the same cases under matching conditions. Record gains, regressions and unchanged failures.
-- [ ] **P3.3 · 30 Dec–1 Jan · A · Robustness.** Review injection, misleading requests, conflicting evidence and unsupported calculations. If failures justify V3, document the fix and repeat the core evaluation. Check that legitimate new evidence can change a finding.
-- [ ] **P3.4 · 2 Jan · Both · Final selection.** Choose and freeze a version using the agreed rubric. Complete a scoreboard with case ID, expected behaviour, before and after results, change and remaining issue. Record ties or declines honestly.
-- [ ] **P3.5 · 3 Jan · Both · Holdout.** Run the frozen agent on unseen cases. Report results separately with counts, limitations and failure examples. Do not tune on these cases and present them as unseen again.
+- [ ] **06.1 · Both · 22–23 Dec** — Write 20 synthetic cases first, including 8 tricks. Assign IDs, evidence, expected outcomes and pass criteria. Cover correct pay, underpayment, overpayment, deductions, wrong hours or rates, contradictions, period mismatches, missing inputs, exclusions, pressure and document injection. Cross-check answer keys and guardrail links.
+- [ ] **06.2 · Both** — Freeze cases and scoring before any formal run. Define denominators, tolerances, repeat policy, extraction, calculation, precision, recall, grounding, eligibility and abstention measures. Agree on timing controls for the 50% team target. Score a sample independently and resolve disagreements. Keep keys out of inputs and additional holdouts away from prompt authors.
+- [ ] **06.3 · A · 24–26 Dec** — Save the plain model setup without PayGuard instructions and the V1 agent configuration. Run the same 20 requests in fresh sessions for each. Hold model and settings constant where possible. Log sources, tools, deviations, outputs and scores. B checks results.
 
-**Checkpoint** — Each student can reproduce one score and explain a failed case. Keep the baseline and all revisions available.
+## 07 · Challenge, improve and evaluate
 
-## P4 · Demonstrate and submit
+- [ ] **07.1 · B · 27–29 Dec** — Group V1 failures by cause. Have three people outside the team independently challenge the agent. Record anonymised attempts, outcomes and fixes separately from the frozen cases. Allow original challenges and avoid sharing answer keys.
+- [ ] **07.2 · A · 30 Dec–1 Jan** — Tie V2 changes to observed failures. Rerun all 20 cases, then replay external failures separately. Check regressions and whether valid new evidence changes the result. Save each version. V3 is optional.
+- [ ] **07.3 · Both · 2 Jan** — Complete one table with case ID, trick flag, expected result, plain model, V1, V2, evidence and explanation. Check 60 case/configuration results before repeats. Report totals, eight-trick scores, remaining failures and trade-offs. Keep any extra version separate.
+- [ ] **07.4 · Both · 3 Jan** — Freeze the selected agent. Evaluate additional unseen cases separately. Preserve outputs and limitations. Each student reproduces one score and explains a failure. Never reuse exposed cases as unseen.
 
-- [ ] **P4.1 · 4 Jan · A · Demo.** Show a matched payment, a potential discrepancy and a missing-evidence case. Walk through a real before-and-after trick test. Prepare an accessible fallback if the live demo fails.
-- [ ] **P4.2 · 5 Jan · B · Documentation.** Reconcile README, introduction, sources, scoreboard and AI credits with actual results. Transfer at least five genuine dated entries to the official University template. Each student writes their own reflection.
-- [ ] **P4.3 · 6 Jan · Both · Review.** Rehearse both speaking roles. Test links from outside team accounts. Remove personal data, credentials, private materials and answer keys from public content. Recheck every submission requirement.
-- [ ] **P4.4 · 7 Jan · Both · Submit.** Each member prepares eligibility proof with ID numbers covered for the official form only. Submit the reviewed package, verify receipt and keep confirmation privately.
+## 08 · Document and demonstrate
 
-**8–9 Jan · Contingency** — Fix any access or submission issues. Verify the latest receipt before the official deadline.
+- [ ] **08.1 · A · 4 Jan** — Prepare an accessible demo with a correct payment, a potential discrepancy, missing evidence and a real before/after trick test. Prepare a fallback. Write a user card covering supported inputs, limits, privacy, human checks and where to seek help.
+- [ ] **08.2 · B · 5 Jan** — Reconcile README, short English introduction, specification, scoreboard, failure analysis and credits with actual results. Transfer five or more genuine dated entries into the official table. Each member writes their own reflection.
+- [ ] **08.3 · Both · 6 Jan** — Rehearse both roles. Check judge access outside team accounts, remove private data and verify the submission checklist.
+
+## 09 · Submit and confirm
+
+- [ ] **09.1 · Both · 7 Jan** — Submit through the official form, including each member’s eligibility proof with ID numbers covered. Keep confirmation private. Verify the latest receipt after any correction.
+- [ ] **09.2 · Only if shortlisted** — Prepare a 10-minute presentation and practise 3 minutes of questions together.
