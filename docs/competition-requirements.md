@@ -2,13 +2,13 @@
 
 Reviewed 15 December 2026. [Official sources Y1–Y7](sources.md#competition-sources) and [roadmap](project-roadmap.md). Status describes evidence in this repository. Pending means the team has not yet recorded verification here.
 
-**First check** — The [University summary](https://yai.sg/university/ai-agents/) defers to the team's full challenge. The private brief, live submission form and registration status were unavailable. Compare them privately before freezing the plan. Record any changes without publishing the brief.
+**16 December update** — The team reported registration, receipt of the challenge pack and a working submission link. Recheck the live form before submission. Keep private materials outside Git.
 
 ## Mandatory checks
 
 | ID | Roadmap | Evidence to verify | Status |
 | --- | --- | --- | --- |
-| C01 | 02.3 | Confirm eligibility, division, payment or waiver and member confirmations by 2 Jan 2027, 23:59 SGT. Under 21 needs parent or guardian confirmation. Locate the emailed team form. Y2–Y4 | Unverified |
+| C01 | 02.3 | Confirm eligibility, division, payment or waiver and member confirmations by 2 Jan 2027, 23:59 SGT. Under 21 needs parent or guardian confirmation. Locate the emailed team form. Y2–Y4 | Registration and link reported. Recheck individual conditions privately. |
 | C02 | 03.1 | Describe the worker and task in the [scope](project-scope.md). Y1 | Approved |
 | C03 | 04.2, 05.1, 06.3, 08.1 | Show a working agent using at least one knowledge source. Demonstrate how AI decides to answer, retrieve, ask a human or refuse. Any real-world action requires prior human approval. PayGuard disables such actions. Y1 | Pending |
 | C04 | 04.2–04.3 | One page covering the specification and a table linking each guardrail to its reason and test ID. Y1 | Pending |
