@@ -10,9 +10,9 @@ The [University Quest summary](https://yai.sg/university/ai-agents/) requires th
 
 **Unverified in the available materials.** The summary does not settle whether friends, classmates or other entrants qualify beyond being outside the team, nor does it prescribe independent sessions, attack authorship, minimum attempts, agent version, tester identification, recordings, screenshots or a specific external retest format. Check the private brief first. If questions remain, agree what to ask the organiser before sending anything. The following procedure is proposed by the team for review.
 
-## Preparation · 02.3
+## Preparation · 07.1
 
-- [ ] Both students check the full brief, registration and evidence requirements privately. Adjust this plan if needed.
+- [x] Registration and challenge pack access reported. Tester candidates identified. Availability remains unconfirmed.
 - [ ] Agree on three willing non-members. Prefer adults outside the project and other competing teams to reduce conflicts. Technical experience is optional. No invitations have been sent as part of this task.
 - [ ] Explain voluntary participation, what will be retained, who will see it and how to stop. Obtain permission before recording or sharing anything. Keep contact and scheduling details outside Git.
 - [ ] Slot RT01 · participant and time unconfirmed.

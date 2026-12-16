@@ -32,6 +32,28 @@ The user assigned 02.2 to the teammate so the two research tasks can proceed in 
 
 - **Records.** The scope permits synthetic or anonymised data. Use synthetic examples exclusively for development and external challenges to minimise privacy risk.
 - **Time savings.** Retain the 50% team target. Define comparable manual and assisted tasks, timing boundaries and equal accuracy criteria before measuring. Report unmeasured outcomes as such.
-- **Implementation.** Compare no-code, low-code and custom options in Stage 04. Platform selection and later-stage roles remain open.
+- **Implementation.** See the platform selection below. Confirm later-stage roles with both students.
 
 For each future decision record the date, alternatives, evidence, trade-offs, student reviewers and outcome.
+
+## 16 December 2026 · 04.1 local prototype
+
+The user chose a custom website with a free-first budget. No-code would simplify setup but requires checking export and arithmetic controls. Low-code could connect services but adds workflow dependencies. Next.js and FastAPI allow local file handling, deterministic arithmetic and repeatable tests at the cost of maintaining two services. Local DistilBERT handles one field. The following selection covers the prototype and proposed evaluation path.
+
+## Platform selection
+
+16 December 2026. The requester selected a custom website and a free-first budget. Codex evaluated the trade-offs below. The teammate's approval of a cloud provider has not been recorded.
+
+| Approach | Records and privacy | Arithmetic and repeated tests | Cost and judge access |
+| --- | --- | --- | --- |
+| No-code assistant | Provider handles documents and retention | Quick prompt trials, limited control over numeric checks and reproducibility | Check plan limits and sign-in requirements before sharing |
+| Low-code workflow | Check logs and retention at every connector | Explicit steps, extra work to version connectors and replay fixtures | Check workflow quotas and public endpoint access |
+| Custom website, chosen | Local synthetic templates, explicit server validation | Python Decimal, versioned CSV fixtures and automated checks | Existing computer, no paid API required. Two processes to maintain. Record a demo for judges. |
+
+**Working model.** Next.js and TypeScript call FastAPI. [DistilBERT ONNX](https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad) extracts one salary span locally. Python verifies the text, matches periods and calculates amounts. This proves a narrow workflow. A generative agent and a plain-model comparison still need development.
+
+**Generative model choice for trials.** [Gemini 3.1 Flash-Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite) has a stable identifier and [free standard input and output](https://ai.google.dev/gemini-api/docs/pricing). [Singapore is supported](https://ai.google.dev/gemini-api/docs/available-regions). [Terms](https://ai.google.dev/gemini-api/terms) restrict developer purpose, age and regions. Require eligible adult developers and exclude clients likely to reach minors. Free use can involve human review. Send synthetic examples only. Do not enable Gemini on an unrestricted public demo.
+
+Before 06.3 check eligibility and the project's [actual limits](https://ai.google.dev/gemini-api/docs/rate-limits) without enabling billing. Budget at least 60 generations for 20 cases across three configurations, plus tool calls and repeats. Verify one synthetic response first. Keep the same model and settings throughout. If blocked, retain the local demo and agree on a generative alternative before starting scored runs. No project quota or live Gemini response was verified.
+
+**Access and budget.** Target S$0 incremental service spend on existing hardware. Record the working local app and verify the video link signed out before submission, as allowed by [question 5](https://yai.sg/kit/YAI-Submission-Guide.pdf). No paid domain or always-on host is required for this route. The temporary tunnel failed public DNS checks. [Render Free](https://render.com/docs/free) can sleep after 15 idle minutes and has usage limits. Public hosting is optional and untested. The recorded HTML sample is for early feedback only.

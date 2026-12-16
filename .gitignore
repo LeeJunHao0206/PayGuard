@@ -14,3 +14,12 @@
 .DS_Store
 Thumbs.db
 ~$*
+
+/models/
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+.venv/
+*.tsbuildinfo
+next-env.d.ts

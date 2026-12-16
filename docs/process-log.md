@@ -46,3 +46,11 @@ Keep the novelty claim narrow. ShiftWallet advertises deferred pay handling. Tes
 Codex linked the two research reports and clarified the synthetic [overtime log](research/timesheet.csv). Requested hours alone cannot establish hours worked. The revised fixture explicitly covers all January overtime. Independent arithmetic using worked hours reproduced S$180 and S$108. The S$72 comparison requires matching periods and known coverage. No new live calculator or agent run took place.
 
 Codex cross-checked the [University summary](https://yai.sg/university/ai-agents/), [rules](https://yai.sg/rules/) and [judging criteria](https://yai.sg/judging/). The submission and process log PDFs were unavailable for a fresh check. Retain the prior references and verify the form and template privately. Student review, registration, private brief and tester confirmations remain outstanding.
+
+## 16 December 2026 · 04.1 local prototype
+
+The team reported mutual research review, registration and submission access. Codex built the [synthetic prototype](platform-poc.md). Local inference read 2288 and an altered 1976. Twelve backend checks and TypeScript passed. Browser checks showed a possible S$72 difference, a period mismatch and missing eligibility. Formal evaluation and external testing remain pending.
+
+### 16 December 2026 · Platform decision review
+
+Compared the original and branched project discussions with main at 4c22bf1. Neither fixed a competing model. The requester selected the custom path. See [platform selection](decision-log.md#platform-selection) for sources and outstanding cloud checks. Codex added a source-text conflict check and pinned the opt-in model. All 16 backend checks passed, including local inference and simulated cloud success, truncation and throttling. Dependency checks, frontend production build and TypeScript passed. No live cloud call, formal evaluation or verified public deployment. A shared offline sample does not count as an external challenge.
