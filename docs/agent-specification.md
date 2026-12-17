@@ -1,32 +1,34 @@
-# PayGuard | Salary review agent
+# PayGuard | Pay and fee review
 
 04.2  /  Design for team review  /  17 December 2026
 
 ## Who it helps
 
-PayGuard helps full-time, monthly-rated employees in Singapore check one salary period. Compare basic pay, check ordinary workday overtime (OT) where Part IV applies, and flag unexplained deductions for review. Use synthetic records only.
+Check one Singapore pay period or project milestone. Full-time and part-time employees can check basic pay, ordinary workday overtime (OT) and deductions. Independent freelancers can check agreed fees, work completed and payments due.
 
 ## How a check works
 
-1. **Read the evidence.** Extract worker ID, duties, basic pay and hours from the contract, actual hours and breaks from the timesheet, and itemised amounts plus separate salary and OT dates from the payslip. Keep each field’s record ID and location.
-2. **Match records.** Confirm the worker, period and completeness. Check duties and pay against Part IV criteria. Compare each component separately. Leave an unresolved amount blank, never zero.
-3. **Calculate and explain.** Python compares like-for-like amounts using decimal arithmetic. Show expected minus reported pay, the formula, source fields, applicable rule, assumptions and next step for each result.
+1. **Choose the check.** Offer manual answers, redacted excerpts or both. A full contract is optional. Ask only for relevant facts. Use aliases, never personal IDs or bank details. Keep private data out of third-party AI. Test with synthetic records only.
+2. **Match the evidence.** Link each field to a record location or user statement. Match worker, dates, units and currency. For freelancers, verify agreed rates, actual hours or accepted work, due terms and receipts. A roster shows planned hours only.
+3. **Calculate.** Use Python decimal arithmetic. Show expected minus reported pay by component, formula, sources, assumptions, gaps and next step. Recheck after corrections.
 
 ## How the agent decides
 
-**Look up** the relevant contract clause and dated Ministry of Manpower (MOM) guidance for the work period. Cite both separately. If a rule is missing or conflicts with the evidence, pause that check for human review.
+**Look up** dated Ministry of Manpower rules and agreement terms separately. Check employee coverage and comparable full-time hours for part-time OT. Use service terms for independent work.
 
-**Ask** for the smallest missing fact or record. For example, request job duties if coverage is unclear. Recheck the affected result when the user replies.
+**Ask** about unclear work status, missing figures or conflicting sources. Never assume zero. Withhold only the affected comparison. Give separate scenarios if each has enough data.
 
-**Answer** with “Amounts align” or “Review suggested” only when evidence supports the comparison. Otherwise report “More information needed” or “Outside scope” and explain why.
+**Answer** with a status per item: Document-backed, Self-reported, Partially Supported, Conflicting Evidence or Insufficient Information. Flag supported gaps for human review. For every user with sufficient figures but incomplete proof, display beside the amount:
 
-**Decline** complex shifts, rest-day or public-holiday pay, CPF, sector-specific checks and legal verdicts. A person verifies findings and decides what to do. PayGuard cannot contact employers, file claims or move money, even with permission.
+**Estimate · For reference only.** Supporting evidence is incomplete. This estimate relies on the stated assumptions and does not establish underpayment.
 
-## Same salary month, different OT periods
+**Decline** legal verdicts, complex shifts, rest-day or holiday pay, CPF and sector-specific checks. People decide what to do. The agent cannot contact others, file claims or move money.
 
-**January OT on a January slip.** Assume coverage under K1. S$2,288 × 12 ÷ (52 × 44) × 1.5 = S$18 per OT hour. T1–T5 show 10 hours (S$180). P1 reports 6 (S$108). Flag a possible S$72 gap and ask about separate adjustments.
+## What changes the answer
 
-**December OT on a January slip.** P2 reports the same S$108 for December. Withhold the January difference and request the payslip covering January OT.
+**Employee.** Assume K1 coverage. T1–T5 show 10 January OT hours at S$18. P1 reports S$108. Review the S$72 gap. P2 covers December, so request January OT records and withhold the difference.
+
+**Freelancer.** Ten self-reported hours × S$15 less S$100 received gives an estimated S$50 gap for reference only. Ask for rate, attendance and payment evidence before treating it as supported.
 
 ## 04.3 | Guardrails pending teammate review
 
