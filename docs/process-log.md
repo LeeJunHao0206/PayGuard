@@ -54,3 +54,7 @@ The team reported mutual research review, registration and submission access. Co
 ### 16 December 2026 · Platform decision review
 
 Compared the original and branched project discussions with main at 4c22bf1. Neither fixed a competing model. The requester selected the custom path. See [platform selection](decision-log.md#platform-selection) for sources and outstanding cloud checks. Codex added a source-text conflict check and pinned the opt-in model. All 16 backend checks passed, including local inference and simulated cloud success, truncation and throttling. Dependency checks, frontend production build and TypeScript passed. No live cloud call, formal evaluation or verified public deployment. A shared offline sample does not count as an external challenge.
+
+## 17 December 2026 · 04.2 specification draft
+
+Codex drafted the [agent specification](agent-specification.md) against scope v1.0, the [University brief](https://yai.sg/university/ai-agents/) and the linked MOM guidance. The visible project conversation and older shared snapshot did not establish a newer guardrail decision. The teammate's live branch conversation was unavailable. Three local model scenario checks passed for aligned OT, a period mismatch and unknown coverage. These only exercise the existing prototype. The wider workflow is a design target. B should review the proposed rules, revise reasons and map each to a test ID. Both students should review the combined page before closing C04.
