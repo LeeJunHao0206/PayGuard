@@ -78,3 +78,11 @@ At the requester's direction, Codex revised T10 and T18 as employee basic-pay sc
 ## 21 December 2026 · Stage 04 closed
 
 The requester reported both students completed the joint design review, including T01 and T08. T01 flags a possible S$72 gap for review. In T08, withdrawing the unsupported S$66 extra pay preserves S$48 of independently supported regular pay. Codex prepared a one-page specification and checked rule mappings. C04 records design approval only. The live part-time walkthrough, remaining application safeguards and formal evaluation are pending. Stage 05 is next.
+
+## 21 December 2026 · Stage 05 rule and evidence package
+
+The requester asked Codex to prepare both tasks against approved scope v1.1 at f836265. Codex checked the MOM pages in the [source register](sources.md#stage-05-source-register), mapped evidence to components and prepared standalone decimal calculations and development checks. SSO historical versions were subsequently checked for December 2025 and January 2026. See the source register for the section 26 change and weekly part-time review. The team decision in PR #13 governs scope. No newer private discussion or independent student sign-off is assumed.
+
+The January OT cross-check gives +72 SGD by two arithmetic paths and the recorded calculator outputs. An unmatched OT period withholds the difference. A withdrawn part-time comparator preserves 48 regular pay and clears 66 extra pay and the combined amount. These are development checks. The second student's independent review, model integration, live application walkthrough and formal evaluation remain separate.
+
+Stage 05 follow-up added weekly part-time tiers, daily reconciliation and a separate rate-basis review result. The reference calculator withholds a single gap when displayed formula and MOM amounts disagree. Synthetic regression checks cover missing data, duplicate dates, corrections and conflicting tiers. Application integration and independent review remain open.
