@@ -1,12 +1,12 @@
 # PayGuard roadmap
 
-**16 December 2026 · Stage 02 closed · 04.1 platform selection complete · 04.2 and 04.3 next** · [Scope approved](project-scope.md)
+**21 December 2026 · 04.1 complete · 04.2 and 04.3 ready for joint review** · [Scope v1.1 proposed](project-scope.md)
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
 ## Where to start
 
-[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Draft one shared specification with guardrails. Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
+[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Review the [one-page specification](agent-specification.md) against the [guardrail checks](guardrail-checks.md). Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
 
 | Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
@@ -35,8 +35,9 @@ Before Stage 04, review the short problem statement, supporting links and limita
 ## 04 · Design the agent
 
 - [x] **04.1 · Platform selection** — React with Next.js and TypeScript for the frontend, and Python with FastAPI for the backend. See the [platform decision and feasibility checks](decision-log.md#platform-selection). Verify cloud eligibility, quota and live inference before freezing the evaluation model in 06.3.
-- [ ] **04.2 · A** — Draft a one-page specification. Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
-- [ ] **04.3 · B** — Include a guardrail table on that page. Give each rule a rationale and test ID. Cover injection, missing evidence, privacy, unsupported accusations and attempted external actions. Walk through a supported and an uncertain case.
+- [x] **04.2 · A · Draft ready for team review** — [Agent specification](agent-specification.md). Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
+- [x] **04.3 · Design drafted** — [15 rules and rationale](agent-specification.md) mapped to [20 proposed cases and 25 engineering checks](guardrail-checks.md). Freeze formal tests only in Stage 06.
+- [ ] **Stage 04 joint review** — Walk through T01 and T08 together, agree on scope v1.1 and resolve feedback before closing C04. Document any unimplemented safeguards.
 
 ## 05 · Build the knowledge base
 
