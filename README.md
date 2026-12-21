@@ -4,7 +4,7 @@ Workers in Singapore may struggle to identify salary discrepancies because relev
 
 PayGuard aims to simplify this process through an AI-powered agent that cross-references employment records against relevant MOM guidelines, identifies potential discrepancies, explains its findings with supporting evidence, and recommends appropriate next steps for human review.
 
-## Stage 04 · Agent design in progress
+## Stage 04 complete · Next up is the knowledge base
 
 The team reviewed [problem validation](docs/problem-validation.md) and the [solution comparison](docs/research/existing-solutions-analysis.md).
 
@@ -12,10 +12,10 @@ The team reviewed [problem validation](docs/problem-validation.md) and the [solu
 
 [Registration and access](docs/competition-requirements.md) were confirmed by the team. Confirm three [external testers](docs/external-testing-plan.md) privately before 22 December.
 
-Two-student University entry for YAI Singapore Season 26/27, Quest 4. Scope v1.0 approved. See the [04.1 platform decision](docs/decision-log.md#platform-selection). The employee-only v1.1 specification and guardrails await joint review. Formal evaluation is pending.
+Two-student University entry for YAI Singapore Season 26/27, Quest 4. See the [04.1 platform decision](docs/decision-log.md#platform-selection). Both students approved the employee-only v1.1 scope, specification and guardrails. Formal evaluation is pending.
 
 Start with the [roadmap](docs/project-roadmap.md). Review the [source register](docs/sources.md), [decisions](docs/decision-log.md), [submission checklist](docs/competition-requirements.md) and [process log guide](docs/process-log.md).
 
-See the [proposed scope v1.1](docs/project-scope.md) and [open decisions](docs/decision-log.md#open-for-team-review). The evaluation targets are team goals. Results will come from a shared 20-case comparison of the plain model, V1 and V2, plus a separate external challenge exercise.
+See the [approved scope v1.1](docs/project-scope.md) and [open decisions](docs/decision-log.md#open-for-team-review). The evaluation targets are team goals. Results will come from a shared 20-case comparison of the plain model, V1 and V2, plus a separate external challenge exercise.
 
 Use synthetic records only. Read [development instructions](AGENTS.md) before contributing.

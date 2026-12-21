@@ -1,19 +1,19 @@
 # PayGuard roadmap
 
-**21 December 2026 · 04.1 complete · 04.2 and 04.3 ready for joint review** · [Scope v1.1 proposed](project-scope.md)
+**21 December 2026 · Stage 04 complete · Stage 05 next** · [Scope v1.1 approved](project-scope.md)
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
 ## Where to start
 
-[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Review the [one-page specification](agent-specification.md) against the [guardrail checks](guardrail-checks.md). Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
+[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Use the [specification](agent-specification.md) and [guardrails](guardrail-checks.md) to build the Stage 05 knowledge base. Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
 
 | Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
 | 01 Identify the problem | Done | Complete | Selection rationale |
 | 02 Validate the problem | 15–16 Dec | Complete | Evidence and limitations reviewed |
-| 03 Define scope | 15 Dec | Approved | Scope v1.0 |
-| 04 Design agent | 17–19 Dec | In progress | One-page specification and guardrails |
+| 03 Define scope | 15–21 Dec | Approved | Scope v1.1 |
+| 04 Design agent | 17–21 Dec | Complete | One-page specification and guardrails |
 | 05 Build knowledge base | 20–21 Dec | Pending | Reviewed rules and calculations |
 | 06 Prepare tests and prompts | 22–26 Dec | Pending | Frozen plan, plain model and V1 records |
 | 07 Evaluate and improve | 27 Dec–3 Jan | Pending | Comparison, external challenges and failure analysis |
@@ -35,9 +35,9 @@ Before Stage 04, review the short problem statement, supporting links and limita
 ## 04 · Design the agent
 
 - [x] **04.1 · Platform selection** — React with Next.js and TypeScript for the frontend, and Python with FastAPI for the backend. See the [platform decision and feasibility checks](decision-log.md#platform-selection). Verify cloud eligibility, quota and live inference before freezing the evaluation model in 06.3.
-- [x] **04.2 · A · Draft ready for team review** — [Agent specification](agent-specification.md). Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
-- [x] **04.3 · Design drafted** — [15 rules and rationale](agent-specification.md) mapped to [20 proposed cases and 25 engineering checks](guardrail-checks.md). Freeze formal tests only in Stage 06.
-- [ ] **Stage 04 joint review** — Walk through T01 (matched monthly OT) and T08 (withdrawn part-time comparator) together, review the employee-only v1.1 draft and resolve feedback before closing C04. Document any unimplemented safeguards.
+- [x] **04.2 · A · Approved** — [Agent specification](agent-specification.md). Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
+- [x] **04.3 · Design approved** — [15 rules and rationale](agent-specification.md) mapped to [20 proposed cases and 25 engineering checks](guardrail-checks.md). Freeze formal tests only in Stage 06.
+- [x] **Stage 04 joint review** — Both students reviewed T01 and T08 and approved scope v1.1 and C04. Implementation limits remain in the [guardrail guide](guardrail-checks.md).
 
 ## 05 · Build the knowledge base
 

@@ -1,8 +1,8 @@
 # PayGuard | Guardrail checks and review guide
 
-**04.3 · Revised 21 December 2026 · Design ready for joint review**
+**04.3 · Revised 21 December 2026 · Design approved by both students**
 
-Read beside the [one-page specification](agent-specification.md) and [proposed scope v1.1](project-scope.md). The current demo covers only selected synthetic monthly OT examples. This guide specifies intended behaviour. It does not certify implementation, compliance or model performance.
+Read beside the [one-page specification](agent-specification.md) and [approved scope v1.1](project-scope.md). The current demo covers only selected synthetic monthly OT examples. This guide specifies intended behaviour. It does not certify implementation, compliance or model performance.
 
 ## How to decide what can be reported
 

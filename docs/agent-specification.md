@@ -1,6 +1,6 @@
 # PayGuard | Employee pay review
 
-04.2 + 04.3  /  Team review draft  /  21 December 2026
+04.2 + 04.3  /  Team approved  /  21 December 2026
 
 ## What the agent checks
 
