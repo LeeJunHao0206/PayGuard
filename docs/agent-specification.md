@@ -24,7 +24,7 @@ For one Singapore pay period, check basic pay, eligible ordinary workday overtim
 | G02  Reject unsafe or unreadable files | Avoid executing untrusted content | T14 |
 | G03  Minimise data and isolate users | Protect identities and pay records | T15 |
 | G04  Verify status before choosing rules | Labels can misclassify workers | T04, T16 |
-| G05  Check both daily OT thresholds | Extra hours can have different rates | T05, T06 |
+| G05  Check both daily OT thresholds | Extra hours can have different rates | T05, T06, T08 |
 | G06  Check pay components independently | Missing OT inputs can coexist with supported basic pay | T07, T08 |
 | G07  Match worker, dates, units and currency | Avoid unrelated comparisons | T03, T17 |
 | G08  Check actual time, breaks and duplicates | Scheduled hours may differ | T09, T17 |
@@ -34,7 +34,7 @@ For one Singapore pay period, check basic pay, eligible ordinary workday overtim
 | G12  Use decimals and separate items | Preserve sign, rounding and basis | T01, T02, T11 |
 | G13  Flag concerns without accusations | Deductions may be explained | T12, T20 |
 | G14  Block contact, claims and payments | Keep decisions with the user | T20 |
-| G15  Clear stale results on failure | Failed checks cannot verify pay | T19 |
+| G15  Withdraw stale results after corrections or failures | Findings depend on current evidence | T08, T19 |
 
 ## What changes the answer
 
