@@ -34,7 +34,7 @@ Before Stage 04, review the short problem statement, supporting links and limita
 
 ## 04 · Design the agent
 
-- [x] **04.1 · Platform selection** — [Decision and feasibility](decision-log.md#platform-selection) recorded. Verify cloud eligibility, quota and live inference before freezing the evaluation model in 06.3.
+- [x] **04.1 · Platform selection** — React with Next.js and TypeScript for the frontend, and Python with FastAPI for the backend. See the [platform decision and feasibility checks](decision-log.md#platform-selection). Verify cloud eligibility, quota and live inference before freezing the evaluation model in 06.3.
 - [ ] **04.2 · A** — Draft a one-page specification. Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
 - [ ] **04.3 · B** — Include a guardrail table on that page. Give each rule a rationale and test ID. Cover injection, missing evidence, privacy, unsupported accusations and attempted external actions. Walk through a supported and an uncertain case.
 
