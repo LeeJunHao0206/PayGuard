@@ -37,7 +37,7 @@ Before Stage 04, review the short problem statement, supporting links and limita
 - [x] **04.1 · Platform selection** — React with Next.js and TypeScript for the frontend, and Python with FastAPI for the backend. See the [platform decision and feasibility checks](decision-log.md#platform-selection). Verify cloud eligibility, quota and live inference before freezing the evaluation model in 06.3.
 - [x] **04.2 · A · Draft ready for team review** — [Agent specification](agent-specification.md). Show user, task, sources, inputs, workflow and report. Define when to answer, retrieve evidence, ask a person or refuse. Keep external actions disabled and explain the human approval boundary.
 - [x] **04.3 · Design drafted** — [15 rules and rationale](agent-specification.md) mapped to [20 proposed cases and 25 engineering checks](guardrail-checks.md). Freeze formal tests only in Stage 06.
-- [ ] **Stage 04 joint review** — Walk through T01 and T08 together, agree on scope v1.1 and resolve feedback before closing C04. Document any unimplemented safeguards.
+- [ ] **Stage 04 joint review** — Walk through T01 (matched monthly OT) and T08 (withdrawn part-time comparator) together, review the employee-only v1.1 draft and resolve feedback before closing C04. Document any unimplemented safeguards.
 
 ## 05 · Build the knowledge base
 

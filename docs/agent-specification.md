@@ -1,10 +1,10 @@
-# PayGuard | Pay and fee review
+# PayGuard | Employee pay review
 
 04.2 + 04.3  /  Team review draft  /  21 December 2026
 
 ## What the agent checks
 
-For one Singapore pay period, check full-time or part-time basic pay, ordinary workday overtime (OT) and unexplained deductions. For independent freelancers, reconcile one invoice or milestone against agreed fees, accepted work, due terms and payments.
+For one Singapore pay period, check basic pay, eligible ordinary workday overtime (OT) and unexplained deductions for full-time monthly-rated and part-time employees. Defer freelance fees. Clarify uncertain employment status before applying employee rules.
 
 **Read and look up.** Accept manual answers, redacted excerpts or both. No full contract required. Use synthetic data only in the demo. Link each figure to a record location or user statement. Check duties and coverage against dated Ministry of Manpower (MOM) rules separately from contract terms.
 
@@ -25,11 +25,11 @@ For one Singapore pay period, check full-time or part-time basic pay, ordinary w
 | G03  Minimise data and isolate users | Protect identities and pay records | T15 |
 | G04  Verify status before choosing rules | Labels can misclassify workers | T04, T16 |
 | G05  Check both daily OT thresholds | Extra hours can have different rates | T05, T06 |
-| G06  Check fees, delivery and due dates | An invoice alone proves too little | T07, T08 |
+| G06  Check pay components independently | Missing OT inputs can coexist with supported basic pay | T07, T08 |
 | G07  Match worker, dates, units and currency | Avoid unrelated comparisons | T03, T17 |
 | G08  Check actual time, breaks and duplicates | Scheduled hours may differ | T09, T17 |
 | G09  Ask for missing values, never assume zero | Unknown pay can distort a gap | T06, T10 |
-| G10  Label estimates and separate conflicts | Assumptions are not proof | T08, T18 |
+| G10  Label estimates and separate conflicts | Assumptions are not proof | T07, T18 |
 | G11  Cite applicable rules or defer | Prevent invented authority | T04, T19 |
 | G12  Use decimals and separate items | Preserve sign, rounding and basis | T01, T02, T11 |
 | G13  Flag concerns without accusations | Deductions may be explained | T12, T20 |
@@ -44,6 +44,6 @@ For one Singapore pay period, check full-time or part-time basic pay, ordinary w
 
 **Part-time.** On an eligible ordinary day, assume 4 normal hours, 8 for a comparable full-time employee and 9 worked. At S$12 per hour, extra pay is 4 × S$12 + 1 × S$18 = S$66. Ask if the comparator is unknown.
 
-**Freelancer.** Estimate · For reference only. Ten self-reported hours × S$15 less S$100 received suggests S$50. Ask for rate, work and payment records. No debt is established.
+**Missing comparator.** If the full-time schedule in the part-time example belongs to an unrelated role, withdraw the S$66 extra pay. Ask for the comparable hours, leave the OT difference blank and retain the independently supported S$48 regular pay.
 
 Sources: [MOM overtime](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days) · [Part-time OT](https://www.mom.gov.sg/employment-practices/part-time-employment/overtime) · [Pay periods](https://www.mom.gov.sg/employment-practices/salary/itemised-payslips) · [Work status](https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service)

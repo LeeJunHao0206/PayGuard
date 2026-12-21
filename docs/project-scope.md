@@ -1,16 +1,16 @@
 # PayGuard | Project scope
 
-**Version 1.1 · Proposed for team review · 17 December 2026**
+**Version 1.1 · Revised for joint review · 21 December 2026**
 
 This revision expands the approved v1.0 full-time scope. It describes the target design. The prototype currently checks synthetic monthly overtime examples only.
 
 ## Purpose and boundaries
 
-Help people working in Singapore compare expected and reported pay for one job and one pay period, invoice or milestone at a time. Explain potential differences without making legal findings. Check components separately so uncertainty about one does not block independent checks.
+Help employees working in Singapore compare expected and reported pay for one job and one pay period at a time. Explain potential differences without making legal findings. Check components separately so uncertainty about one does not block independent checks.
 
-- **Full-time employees.** Compare basic pay, check ordinary workday overtime (OT) where eligible and screen unexplained deductions.
+- **Full-time, monthly-rated employees.** Compare basic pay, check ordinary workday overtime (OT) where eligible and screen unexplained deductions.
 - **Part-time employees.** Check agreed hours, basic rates, deductions and ordinary workday OT. Use comparable full-time hours where required. Never assume an eight-hour comparator.
-- **Independent freelancers.** Reconcile hourly, fixed, unit or milestone fees against agreed terms, work delivered, due dates and payments. Separate disputed, outstanding, overdue and not-yet-due amounts. Apply premiums only when supported by the agreement or clearly identified as assumptions in an estimate. Do not import employee OT rules.
+- **Deferred.** Freelance fees, invoices and milestones are outside the MVP.
 - **Unclear relationship.** Ask about actual duties, control over hours and methods, substitution, tools, expenses and financial risk. A job label alone cannot decide status. Refer unresolved classification to a person. Offer only explicit hypothetical calculations that do not require a legal classification.
 
 ## Intake without a full contract
@@ -19,14 +19,13 @@ Offer guided manual entry, selected redacted evidence, or a combination. No docu
 
 | Check | Questions to ask when needed |
 | --- | --- |
-| Start | Which job type and component are you checking? Is the work in Singapore? Which period or milestone, currency and comparison date? Which figures come from records, memory or estimates? |
+| Start | Which job type and component are you checking? Is the work in Singapore? Which pay period, currency and comparison date? Which figures come from records, memory or estimates? |
 | Employee terms | What duties and management responsibilities apply? What is your basic rate and unit, excluding bonuses and allowances? What normal days, daily and weekly hours and breaks were agreed? Did the rate change? |
 | Basic pay | Was the period complete? What units were scheduled, worked and paid? Did joining, leaving, unpaid leave or adjustments affect pay? What basic amount and period appear on the slip? |
 | OT | For each date, what was scheduled and actually worked, excluding breaks? Was the extra work required or approved? Was it an ordinary workday? What rate and cycle apply? Which salary and OT dates, hours, amounts and corrections appear on each slip? |
 | Part-time OT | What are the normal daily and weekly hours of a similar full-time worker? What supports those hours and your hourly basic rate? If only gross pay is known, what does it include? |
 | Deductions | What was deducted, when, how much and why? What authorisation, reversal or reimbursement exists? If checking totals, what gross, deductions and net figures are shown? |
-| Service fees | What scope, rates, units, caps, changes and premiums did both sides agree? What hours were actually worked after breaks, or what was delivered and accepted? What remains disputed? |
-| Settlement | What triggers payment? What are the invoice, acceptance and due dates? Which deposits, credits, taxes, expenses, fees or retentions apply? What was paid, when and against which component? A net transfer alone does not identify basic or OT pay. |
+| Payment records | Which period and component does each entry cover? Check adjustments and split payments. A net transfer alone cannot identify basic or OT pay. |
 
 ## Evidence and estimation policy
 
@@ -40,7 +39,7 @@ Label each material field and each comparison. Keep a source alias, page, line o
 | Conflicting Evidence | Sources disagree. Show the conflict and request clarification. |
 | Insufficient Information | Essential inputs are missing. Ask for the smallest missing fact. |
 
-For a supported freelancer finding require evidence of the agreed rate or fee, actual work or acceptance as applicable, and payments for that same work. Use accepted quotes or messages, attendance logs or client confirmation, delivery receipts and redacted payment records. A rota shows planned hours only. A unilateral invoice cannot establish acceptance of a price. Check due terms before suggesting lateness.
+For an employee comparison, match the agreed rate, actual work and reported pay for the same component and period. A rota shows planned hours only. Identify what each record supports.
 
 For **all users**, calculate when the necessary figures and basis are known, even without documents. If support is incomplete, place this notice beside every affected amount, including exports:
 
