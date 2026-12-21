@@ -1,6 +1,6 @@
 # PayGuard | Project scope
 
-**Version 1.1 · Revised for joint review · 21 December 2026**
+**Version 1.1 · Approved by both students · 21 December 2026**
 
 This revision expands the approved v1.0 full-time scope. It describes the target design. The prototype currently checks synthetic monthly overtime examples only.
 

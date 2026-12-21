@@ -11,7 +11,7 @@ Reviewed 15 December 2026. [Official sources Y1–Y7](sources.md#competition-sou
 | C01 | 02.3 | Confirm eligibility, division, payment or waiver and member confirmations by 2 Jan 2027, 23:59 SGT. Under 21 needs parent or guardian confirmation. Locate the emailed team form. Y2–Y4 | Registration and link reported. Recheck individual conditions privately. |
 | C02 | 03.1 | Describe the worker and task in the [scope](project-scope.md). Y1 | Approved |
 | C03 | 04.2, 05.1, 06.3, 08.1 | Show a working agent using at least one knowledge source. Demonstrate how AI decides to answer, retrieve, ask a human or refuse. Any real-world action requires prior human approval. PayGuard disables such actions. Y1 | Pending |
-| C04 | 04.2–04.3 | One page covering the specification and a table linking each guardrail to its reason and test ID. Y1 | [Draft](agent-specification.md) ready for joint review |
+| C04 | 04.2–04.3 | One page covering the specification and a table linking each guardrail to its reason and test ID. Y1 | [Design](agent-specification.md) approved by both students on 21 Dec. One-page layout checked. |
 | C05 | 06.1–06.2 | Date and freeze 20 cases before tests, including eight tricks. Keep expected outcomes and scoring rules. Y1 | Pending |
 | C06 | 06.3, 07.2–07.3 | One comparison table covering the same cases on the plain model and two agent versions. Make the before/after trick scores easy to find. Y1 | Pending |
 | C07 | 02.3, 07.1–07.3 | Three people outside the team challenge the agent. Preserve actual outcomes and analyse failures. [Testing plan](external-testing-plan.md). Y1 | Plan drafted, participation unconfirmed |

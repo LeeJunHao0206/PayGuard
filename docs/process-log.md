@@ -74,3 +74,7 @@ The requester chose full-time monthly-rated and part-time employee pay for the M
 ## 21 December 2026 · Employee guardrail review
 
 At the requester's direction, Codex revised T10 and T18 as employee basic-pay scenarios, extended E22 with a part-time application check and linked T08 to G15. These are proposed checks awaiting team review and execution.
+
+## 21 December 2026 · Stage 04 closed
+
+The requester reported both students completed the joint design review, including T01 and T08. T01 flags a possible S$72 gap for review. In T08, withdrawing the unsupported S$66 extra pay preserves S$48 of independently supported regular pay. Codex prepared a one-page specification and checked rule mappings. C04 records design approval only. The live part-time walkthrough, remaining application safeguards and formal evaluation are pending. Stage 05 is next.
