@@ -42,6 +42,8 @@ The user chose a custom website with a free-first budget. No-code would simplify
 
 ## Platform selection
 
+**Frontend.** The requester confirmed React with Next.js and TypeScript. The prototype already uses this stack. Keeping it lets the team focus on evidence checks and agent evaluation. The frontend calls the Python backend through FastAPI.
+
 16 December 2026. The requester selected a custom website and a free-first budget. Codex evaluated the trade-offs below. The teammate's approval of a cloud provider has not been recorded.
 
 | Approach | Records and privacy | Arithmetic and repeated tests | Cost and judge access |
@@ -50,7 +52,7 @@ The user chose a custom website with a free-first budget. No-code would simplify
 | Low-code workflow | Check logs and retention at every connector | Explicit steps, extra work to version connectors and replay fixtures | Check workflow quotas and public endpoint access |
 | Custom website, chosen | Local synthetic templates, explicit server validation | Python Decimal, versioned CSV fixtures and automated checks | Existing computer, no paid API required. Two processes to maintain. Record a demo for judges. |
 
-**Working model.** Next.js and TypeScript call FastAPI. [DistilBERT ONNX](https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad) extracts one salary span locally. Python verifies the text, matches periods and calculates amounts. This proves a narrow workflow. A generative agent and a plain-model comparison still need development.
+**Working model.** [DistilBERT ONNX](https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad) extracts one salary span locally. Python verifies the text, matches periods and calculates amounts. This proves a narrow workflow. A generative agent and a plain-model comparison still need development.
 
 **Generative model choice for trials.** [Gemini 3.1 Flash-Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite) has a stable identifier and [free standard input and output](https://ai.google.dev/gemini-api/docs/pricing). [Singapore is supported](https://ai.google.dev/gemini-api/docs/available-regions). [Terms](https://ai.google.dev/gemini-api/terms) restrict developer purpose, age and regions. Require eligible adult developers and exclude clients likely to reach minors. Free use can involve human review. Send synthetic examples only. Do not enable Gemini on an unrestricted public demo.
 
