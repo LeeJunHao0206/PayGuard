@@ -1,12 +1,12 @@
 # PayGuard roadmap
 
-**21 December 2026 · Stage 04 complete · Stage 05 next** · [Scope v1.1 approved](project-scope.md)
+**21 December 2026 · Stage 05 materials ready for review** · [Scope v1.1 approved](project-scope.md)
 
 Target submission on 7 January 2027. Keep 8–9 January for access issues or corrections. The [deadline](https://yai.sg/rules/) is 9 January 2027, 23:59 SGT.
 
 ## Where to start
 
-[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Use the [specification](agent-specification.md) and [guardrails](guardrail-checks.md) to build the Stage 05 knowledge base. Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
+[Try the local prototype](platform-poc.md). See the [platform decision](decision-log.md#platform-selection). Use the [specification](agent-specification.md) and [guardrails](guardrail-checks.md) to review the [rules](knowledge/employee-rules.md) and [calculations](knowledge/evidence-and-calculations.md). Confirm RT01–RT03 privately before 22 December as Stage 07 preparation.
 
 | Stage | Target | Status | Completion evidence |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Target submission on 7 January 2027. Keep 8–9 January for access issues or cor
 | 02 Validate the problem | 15–16 Dec | Complete | Evidence and limitations reviewed |
 | 03 Define scope | 15–21 Dec | Approved | Scope v1.1 |
 | 04 Design agent | 17–21 Dec | Complete | One-page specification and guardrails |
-| 05 Build knowledge base | 20–21 Dec | Pending | Reviewed rules and calculations |
+| 05 Build knowledge base | 20–21 Dec | Review | Rule map and reproducible checks |
 | 06 Prepare tests and prompts | 22–26 Dec | Pending | Frozen plan, plain model and V1 records |
 | 07 Evaluate and improve | 27 Dec–3 Jan | Pending | Comparison, external challenges and failure analysis |
 | 08 Document and demonstrate | Ongoing through 6 Jan | Started | Demo, user card, log and introduction |
@@ -41,8 +41,9 @@ Before Stage 04, review the short problem statement, supporting links and limita
 
 ## 05 · Build the knowledge base
 
-- [ ] **05.1 · B** — Map coverage, duties, exclusions, salary components, breaks, overtime, deductions and payment periods to dated official sources. Separate statutory and contractual rules. Include exceptions, missing facts and effective dates.
-- [ ] **05.2 · A** — Map contract, timesheet and payslip fields to document locations and periods. Define the report for matches, discrepancies and insufficient evidence. Show formula inputs, units and rounding. B independently recalculates a supported example and checks when to withhold a result.
+- [x] **05.1 · Rule map prepared** — [Employee rules](knowledge/employee-rules.md) and [official sources](sources.md#stage-05-source-register). SSO versions checked for December 2025 and January 2026. Check other dates separately.
+- [x] **05.2 · Reference design prepared** — [Evidence, calculations and report](knowledge/evidence-and-calculations.md) with [development tests](../backend/test_pay_reference.py).
+- [ ] **Independent review** — B recalculates T01, explains T03 withholding and checks T08 invalidation. Record the outcome before closing Stage 05.
 
 ## 06 · Prepare the comparison before testing
 

@@ -46,3 +46,34 @@ Checked 15 December 2026 for [Task 02.3](competition-requirements.md). These are
 | Y5 | [Process log template](https://yai.sg/kit/YAI-Process-Log-Template.pdf) · pp. 1–10 | Parts A–D. The filled example is illustrative. |
 | Y6 | [Judging](https://yai.sg/judging/) · criteria table | Weights, scoring evidence and completeness cap |
 | Y7 | [Resources](https://yai.sg/resources/) · tool credits | Credit tools and models in both introduction and log. Partner offers are optional. |
+
+## Stage 05 source register
+
+Reviewed 21 December 2026. All entries below are Singapore Ministry of Manpower (MOM) guidance. Use the linked section and rule ID in [05.1](knowledge/employee-rules.md). Dates in the last column are applicability milestones where expressly supported. Otherwise these are current guidance snapshots with no verified original commencement or publication date. The review date is not a legal effective date. For historical or changed rules, check the operative version before making a statutory claim.
+
+| ID | Official page | Locator | Application and limits |
+| --- | --- | --- | --- |
+| KB-R | [Contract of service](https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service) | Differences between contracts of service and for service • key employment terms | Relationship indicators. Written terms for covered hires from 1 Apr 2016, contract of at least 14 days, issue within 14 days of starting. No single classification test. |
+| KB-C | [Employment Act coverage](https://www.mom.gov.sg/employment-practices/employment-act/who-is-covered) | Who is covered • Part 4 • managers and workmen | Current duties, exclusions and basic pay thresholds. See KB-A for the 2019 change. |
+| KB-A | [Employment Act amendments](https://www.mom.gov.sg/employment-practices/employment-act/amendments-to-the-act) | Changes to Part 4 coverage | 1 Apr 2019. Non-workman threshold S$2,600. Do not backdate. |
+| KB-K | [Key employment terms](https://www.mom.gov.sg/employment-practices/contract-of-service/key-employment-terms) | Items 3–13 | Contract dates, arrangements, pay, deductions and OT terms. See KB-R for timing. |
+| KB-P | [Part-time definition](https://www.mom.gov.sg/employment-practices/part-time-employment/who-is-a-part-time-employee) | Definition and contract fields | Contracted weekly hours below 35. Hourly basic and gross rates are distinct. |
+| KB-O | [Hours and overtime](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days) | Break times • normal hours • OT rate table and limits | Ordinary workdays, monthly formula, non-workman cap and timing. Exemptions and alternative schedules require review. |
+| KB-T | [Part-time overtime](https://www.mom.gov.sg/employment-practices/part-time-employment/overtime) | Daily bands and worked example | Use a similar full-time employee for the daily comparison. The example separates four standard extra hours and one premium hour. |
+| KB-S | [Monthly and daily pay](https://www.mom.gov.sg/employment-practices/salary/monthly-and-daily-salary) | Incomplete month formula and definitions | Monthly gross basis and working-day denominator. Entitled leave and holiday treatment affect the inputs. |
+| KB-I | [Itemised payslips](https://www.mom.gov.sg/employment-practices/salary/itemised-payslips) | Requirements and item list 3–12 | 1 Apr 2016 for covered employees. Separate OT dates where different. A slip records reported pay. |
+| KB-W | [Pay timing](https://www.mom.gov.sg/employment-practices/salary/paying-salary) | When salary must be paid • final salary | Ordinary 7/14-day windows. Check termination, notice, tax clearance and other exceptions. |
+| KB-D | [Permitted deductions](https://www.mom.gov.sg/employment-practices/salary/salary-deductions) | Types • maximum • migrant worker restrictions | Screen reasons, limits, consent and exceptions. Do not apply a single cap to every line. |
+
+KB-A agrees with KB-C on the post-amendment non-workman threshold. KB-O supplies the hourly cap and KB-W independently confirms the ordinary OT deadline. KB-P and KB-T address different questions, employment type and daily extra pay. The statutory cross-check below supplements the MOM guidance.
+
+### Historical verification for the payroll fixtures
+
+Reviewed on 21 December 2026 against Singapore Statutes Online (SSO). P2 covers December 2025 OT. P1 covers January 2026 OT. Match each event to the applicable law, including the actual date of a deduction.
+
+- [Employment Act 1968, 29 May 2022 to 4 December 2025](https://sso.agc.gov.sg/Act/EmA1968/Historical/20220529?DocDate=20251128&ValidDate=20220529&WholeDoc=1) covers 1–4 December. [Version effective 5 December 2025](https://sso.agc.gov.sg/Act/EmA1968?ValidDate=20251205) covers the rest of December and January. The timeline showed no intervening version.
+- Both texts agree on ss 20, 20A, 21, 27, 32, 35, 38, 66A and 96. See R03–R04 for classification and thresholds, R06–R08 for hours and rates, R10–R11 for incomplete months, periods, deadlines and payslips, and R12 for deductions. Section 21(2) measures 14 days from the end of the salary period in which the OT was worked.
+- R08. Both Fourth Schedules use 12 times monthly basic divided by 52 times 44 for monthly workmen and non-workmen. Section 38(4) sets the minimum multiplier at 1.5 for qualifying work. The S$13.60 figure comes from KB-O. For S$2,600 and two hours, the MOM example gives S$40.80 while the unrounded formula gives S$40.91 rounded at the end. Show both and refer the difference for review. Neither figure settles a disputed claim.
+- R12. Act 19 of 2025 amended s 26 from 5 December. New s 26(1)(d)–(e) covers specified recovery declarations appointing the employer as agent for outstanding MediShield Life or CareShield Life scheme premiums. Verify the instrument, date and authority. Do not backdate these grounds or infer authority from a label. Check s 32 exclusions and final salary separately.
+- R09. [Employment (Part-Time Employees) Regulations, version effective 1 April 2019](https://sso.agc.gov.sg/SL/EmA1968-RG8?DocDate=20190329&ValidDate=20190401) spans both months. Regulation 5(1)(a) and (b) covers daily and weekly excess respectively. Regulation 5(2) disapplies s 38(6). Use the applicable hourly basic rate under regulation 2. Do not add overlapping hours twice.
+- This check covers the named provisions for the fixture dates. Other periods, special exemptions, subsidiary payslip field requirements and individual coverage need their own checks.

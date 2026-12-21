@@ -4,7 +4,9 @@ Workers in Singapore may struggle to identify salary discrepancies because relev
 
 PayGuard aims to simplify this process through an AI-powered agent that cross-references employment records against relevant MOM guidelines, identifies potential discrepancies, explains its findings with supporting evidence, and recommends appropriate next steps for human review.
 
-## Stage 04 complete · Next up is the knowledge base
+## Stage 05 · Employee pay knowledge base
+
+Read [05.1 employment rules](docs/knowledge/employee-rules.md) and [05.2 evidence and calculations](docs/knowledge/evidence-and-calculations.md). Run `python -m pytest -q backend/test_pay_reference.py` for the standalone reference checks. The live demo still covers the bundled monthly OT examples.
 
 The team reviewed [problem validation](docs/problem-validation.md) and the [solution comparison](docs/research/existing-solutions-analysis.md).
 
