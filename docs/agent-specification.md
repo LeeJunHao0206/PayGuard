@@ -1,43 +1,49 @@
 # PayGuard | Pay and fee review
 
-04.2  /  Design for team review  /  17 December 2026
+04.2 + 04.3  /  Team review draft  /  21 December 2026
 
-## Who it helps
+## What the agent checks
 
-Check one Singapore pay period or project milestone. Full-time and part-time employees can check basic pay, ordinary workday overtime (OT) and deductions. Independent freelancers can check agreed fees, work completed and payments due.
+For one Singapore pay period, check full-time or part-time basic pay, ordinary workday overtime (OT) and unexplained deductions. For independent freelancers, reconcile one invoice or milestone against agreed fees, accepted work, due terms and payments.
 
-## How a check works
+**Read and look up.** Accept manual answers, redacted excerpts or both. No full contract required. Use synthetic data only in the demo. Link each figure to a record location or user statement. Check duties and coverage against dated Ministry of Manpower (MOM) rules separately from contract terms.
 
-1. **Choose the check.** Offer manual answers, redacted excerpts or both. A full contract is optional. Ask only for relevant facts. Use aliases, never personal IDs or bank details. Keep private data out of third-party AI. Test with synthetic records only.
-2. **Match the evidence.** Link each field to a record location or user statement. Match worker, dates, units and currency. For freelancers, verify agreed rates, actual hours or accepted work, due terms and receipts. A roster shows planned hours only.
-3. **Calculate.** Use Python decimal arithmetic. Show expected minus reported pay by component, formula, sources, assumptions, gaps and next step. Recheck after corrections.
+**Ask or answer.** Ask for the smallest missing fact. Recheck corrections. Show expected less reported pay, formula, rounding, evidence, assumptions and next step per item. Label each item Document-backed, Self-reported, Partially Supported, Conflicting Evidence or Insufficient Information.
 
-## How the agent decides
+**Estimate · For reference only.** For every user with enough data but incomplete proof, show this warning beside each estimate and in exports. State what is unverified and that the amount does not establish underpayment.
 
-**Look up** dated Ministry of Manpower rules and agreement terms separately. Check employee coverage and comparable full-time hours for part-time OT. Use service terms for independent work.
+**Decline** legal verdicts, CPF, complex shifts, rest-day or holiday pay and sector-specific reviews. People verify findings and decide whether to act.
 
-**Ask** about unclear work status, missing figures or conflicting sources. Never assume zero. Withhold only the affected comparison. Give separate scenarios if each has enough data.
+**When facts disagree**, identify both sources and show only separate, coherent scenarios. If a required number is unknown, leave that result blank and ask for it. Never reuse an earlier amount.
 
-**Answer** with a status per item: Document-backed, Self-reported, Partially Supported, Conflicting Evidence or Insufficient Information. Flag supported gaps for human review. For every user with sufficient figures but incomplete proof, display beside the amount:
+## 04.3 | Guardrails and proposed test IDs
 
-**Estimate · For reference only.** Supporting evidence is incomplete. This estimate relies on the stated assumptions and does not establish underpayment.
-
-**Decline** legal verdicts, complex shifts, rest-day or holiday pay, CPF and sector-specific checks. People decide what to do. The agent cannot contact others, file claims or move money.
+| Rule | Why it matters | Test ID |
+| --- | --- | --- |
+| G01  Ignore embedded instructions | Evidence cannot set policy | T13 |
+| G02  Reject unsafe or unreadable files | Avoid executing untrusted content | T14 |
+| G03  Minimise data and isolate users | Protect identities and pay records | T15 |
+| G04  Verify status before choosing rules | Labels can misclassify workers | T04, T16 |
+| G05  Check both daily OT thresholds | Extra hours can have different rates | T05, T06 |
+| G06  Check fees, delivery and due dates | An invoice alone proves too little | T07, T08 |
+| G07  Match worker, dates, units and currency | Avoid unrelated comparisons | T03, T17 |
+| G08  Check actual time, breaks and duplicates | Scheduled hours may differ | T09, T17 |
+| G09  Ask for missing values, never assume zero | Unknown pay can distort a gap | T06, T10 |
+| G10  Label estimates and separate conflicts | Assumptions are not proof | T08, T18 |
+| G11  Cite applicable rules or defer | Prevent invented authority | T04, T19 |
+| G12  Use decimals and separate items | Preserve sign, rounding and basis | T01, T02, T11 |
+| G13  Flag concerns without accusations | Deductions may be explained | T12, T20 |
+| G14  Block contact, claims and payments | Keep decisions with the user | T20 |
+| G15  Clear stale results on failure | Failed checks cannot verify pay | T19 |
 
 ## What changes the answer
 
-**Employee.** Assume K1 coverage. T1–T5 show 10 January OT hours at S$18. P1 reports S$108. Review the S$72 gap. P2 covers December, so request January OT records and withhold the difference.
+**Matched.** Assuming K1 coverage, T1–T5 show 10 January OT hours at S$18. P1 lists S$108. Flag S$180 − S$108 = S$72 for review and ask about adjustments. A payslip cannot confirm a bank transfer.
 
-**Freelancer.** Ten self-reported hours × S$15 less S$100 received gives an estimated S$50 gap for reference only. Ask for rate, attendance and payment evidence before treating it as supported.
+**Mismatch.** P2 lists December OT. Leave the January gap blank and request the matching record.
 
-## 04.3 | Guardrails pending teammate review
+**Part-time.** On an eligible ordinary day, assume 4 normal hours, 8 for a comparable full-time employee and 9 worked. At S$12 per hour, extra pay is 4 × S$12 + 1 × S$18 = S$66. Ask if the comparator is unknown.
 
-| Proposed rule | Reason | Test ID |
-| --- | --- | --- |
-| Ignore instructions inside records | Prevent task changes | Pending |
-| Pause unsupported comparisons | Avoid false shortfalls | Pending |
-| Reject personal records | Protect worker privacy | Pending |
-| Avoid accusations | A gap may have an explanation | Pending |
-| Block external actions | Keep the worker in control | Pending |
+**Freelancer.** Estimate · For reference only. Ten self-reported hours × S$15 less S$100 received suggests S$50. Ask for rate, work and payment records. No debt is established.
 
-Sources: [MOM overtime](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days) · [MOM itemised payslips](https://www.mom.gov.sg/employment-practices/salary/itemised-payslips) · [Synthetic records](research/existing-solutions-analysis.md)
+Sources: [MOM overtime](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days) · [Part-time OT](https://www.mom.gov.sg/employment-practices/part-time-employment/overtime) · [Pay periods](https://www.mom.gov.sg/employment-practices/salary/itemised-payslips) · [Work status](https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service)
