@@ -66,3 +66,7 @@ The requester took on the guardrail draft. Codex checked the open PR at 846c3ee 
 ## 21 December 2026 · 04.3 revision and prototype checks
 
 Codex compared the local design with PR #9 at 846c3ee and aligned the 04.1 wording with the merged PR #10. The latest available project chat snapshot did not establish teammate review. The revised design identifies G01–G15, 20 proposed scenarios and 25 engineering checks. The review order now covers concurrent risks, corrections, disputed payments and user pressure. The one-page PDF and ID coverage were checked. The prototype now limits validation responses, rejects conflicting template values before inference, checks selected fixture data and withholds invalid model text. The local backend suite passed 59 development tests, including 43 added checks. No formal model scores, user trials, or production readiness are claimed. Joint review and the Phase 06 freeze remain open.
+
+## 21 December 2026 · Employee MVP scope review
+
+The requester chose full-time monthly-rated and part-time employee pay for the MVP and deferred freelance fees. Codex revised the draft scope, specification and public test mappings. T07 covers partial evidence for basic pay. T08 checks withdrawal of a part-time OT result after a comparator is corrected. Joint review and formal evaluation remain pending.
