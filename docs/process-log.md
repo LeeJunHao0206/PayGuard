@@ -70,3 +70,7 @@ Codex compared the local design with PR #9 at 846c3ee and aligned the 04.1 wordi
 ## 21 December 2026 · Employee MVP scope review
 
 The requester chose full-time monthly-rated and part-time employee pay for the MVP and deferred freelance fees. Codex revised the draft scope, specification and public test mappings. T07 covers partial evidence for basic pay. T08 checks withdrawal of a part-time OT result after a comparator is corrected. Joint review and formal evaluation remain pending.
+
+## 21 December 2026 · Employee guardrail review
+
+At the requester's direction, Codex revised T10 and T18 as employee basic-pay scenarios, extended E22 with a part-time application check and linked T08 to G15. These are proposed checks awaiting team review and execution.
