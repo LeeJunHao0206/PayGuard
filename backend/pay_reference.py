@@ -79,7 +79,7 @@ def net_minutes(start, end, excluded):
     return end - start - excluded
 
 
-def part_day(rate, normal, actual, comparator, *, eligible, ordinary):
+def part_day(rate, normal, actual, comparator, *, eligible, ordinary, no_similar_employee=False):
     """R09. Daily component only. Review weekly excess separately before reporting. Rebuild after each edit."""
     result = dict(regular=None, standard_extra=None, premium_extra=None, extra=None, total=None)
     if ordinary is not True or any(x is None for x in (rate, normal, actual)):
@@ -93,6 +93,8 @@ def part_day(rate, normal, actual, comparator, *, eligible, ordinary):
     if a <= n:
         result.update(standard_extra=D(0), premium_extra=D(0), extra=D(0), total=result["regular"])
         return result
+    if no_similar_employee is True:
+        comparator = 8
     if eligible is not True or comparator is None:
         return result
     f = _value(comparator, positive=True, hours=True)
@@ -188,9 +190,11 @@ def matched_comparison(expected, reported, *, target, line, evidence, conflict=F
     aligned = aligned and same_period(target["period"], line.get(period_key))
     return compare(expected, reported, evidence=evidence, aligned=aligned, conflict=conflict)
 
-def part_week(rate, normal, comparator, days, *, start, eligible, ordinary, weekly_only=False):
+def part_week(rate, normal, comparator, days, *, start, eligible, ordinary, weekly_only=False,
+              no_similar_employee=False):
     """Seven ordered (ISO date, normal, actual, comparable daily hours) rows.
-    Only combine matching daily and weekly tiers, or a single active basis.
+    Preserve daily premiums when weekly excess covers the same extra hours.
+    Other overlapping allocations require review.
     """
     result = dict(status="Check week", daily=None, weekly=None, total=None, extra=None)
     if eligible is not True or ordinary is not True or None in (rate, normal, start):
@@ -227,9 +231,11 @@ def part_week(rate, normal, comparator, days, *, start, eligible, ordinary, week
         actual += a
         if a > d:
             daily_extra += a - d
+            if no_similar_employee is True:
+                similar = 8
             if similar is None:
                 daily_ok = False
-            else:
+            if similar is not None:
                 f = _value(similar, hours=True)
                 if not d <= f <= 12:
                     daily_ok = False
@@ -245,6 +251,8 @@ def part_week(rate, normal, comparator, days, *, start, eligible, ordinary, week
 
     if daily_ok and not weekly_only:
         result["daily"] = tiers(daily_extra, daily_premium)
+    if no_similar_employee is True:
+        comparator = 44
     if comparator is None:
         return result
     full = _value(comparator, positive=True)
@@ -258,7 +266,7 @@ def part_week(rate, normal, comparator, days, *, start, eligible, ordinary, week
         return result
     if not daily_ok:
         return result
-    if excess and result["daily"] != result["weekly"]:
+    if excess and not (excess == daily_extra and premium <= daily_premium):
         result["status"] = "Reconcile overlapping tiers"
         return result
     extra = result["daily"]["extra"]
