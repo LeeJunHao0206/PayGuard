@@ -209,8 +209,8 @@ def test_week_tiers(hours, extra, total, weekly_only):
 def test_overlap_and_correction():
     r = week([9, 4, 4, 4, 4, 0, 0])
     assert r["weekly"]["extra"] == 60 and r["daily"]["extra"] == 66
-    assert r["extra"] is r["total"] is None
-    assert r["status"] == "Reconcile overlapping tiers"
+    assert r["extra"] == 66 and r["total"] == 306
+    assert r["status"] == "Reconciled"
     r = week([9]*5+[0, 0], comparator=None)
     assert r["daily"]["extra"] == 330 and r["weekly"] is r["total"] is None
     r = week([6, 2, 4, 4, 4, 0, 0])
@@ -230,3 +230,15 @@ def test_week_missing_or_special_day():
         assert week([value]*5+[0, 0])["total"] is None
     assert week([5]*6+[0])["total"] is None
     assert week([7]*5+[0, 0], comparator=35)["weekly"]["premium_hours"] == 0
+
+
+def test_confirmed_absence_and_unknown_comparator():
+    args = dict(rate=12, normal=4, actual=9, comparator=None,
+                eligible=True, ordinary=True)
+    assert pay.part_day(**args)["extra"] is None
+    assert pay.part_day(**args, no_similar_employee=True)["extra"] == 66
+    rows = [(f"2026-01-{i+5:02}", 4 if i < 5 else 0,
+             9 if i == 0 else (4 if i < 5 else 0), None) for i in range(7)]
+    assert week([], days=rows, comparator=None)["total"] is None
+    result = week([], days=rows, comparator=None, no_similar_employee=True)
+    assert result["extra"] == 66 and result["total"] == 306
